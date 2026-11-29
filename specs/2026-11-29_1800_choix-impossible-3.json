@@ -1,0 +1,17 @@
+{
+  "accent": "orange",
+  "seed": 2918,
+  "music": "stade",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "CHOIX IMPOSSIBLE N°3", "lines": [{"t": "ROBBEN", "color": "gold"}, {"t": "OU SALAH ?", "color": "white"}],
+     "size": 180, "sub": ["Tu n'en gardes qu'un", "3 manches · légende contre actuel"]},
+    {"type": "poll", "dur": 3.0, "lines": [{"t": "MANCHE 1", "color": "gold"}, {"t": "L'AILIER", "color": "white"}], "size": 120,
+     "options": [{"label": "ROBBEN", "color": "orange"}, {"label": "SALAH", "color": "red"}], "cta": "Lequel tu gardes ?"},
+    {"type": "poll", "dur": 3.0, "lines": [{"t": "MANCHE 2", "color": "gold"}, {"t": "LE MENEUR", "color": "white"}], "size": 120,
+     "options": [{"label": "KAKÁ", "color": "red"}, {"label": "DE BRUYNE", "color": "cyan"}], "cta": "Lequel tu gardes ?"},
+    {"type": "poll", "dur": 3.0, "lines": [{"t": "MANCHE 3", "color": "gold"}, {"t": "LE BUTEUR", "color": "white"}], "size": 120,
+     "options": [{"label": "ETO'O", "color": "blue"}, {"label": "HAALAND", "color": "cyan"}], "cta": "Lequel tu gardes ?"},
+    {"type": "statement", "dur": 4.5, "lines": [{"t": "ROBBEN OU SALAH ?", "color": "white"}, {"t": "KAKÁ OU DE BRUYNE ?", "color": "white"}, {"t": "ETO'O OU HAALAND ?", "color": "gold"}],
+     "box": ["Écris ton trio", "en commentaire"], "size": 66}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "accent": {"split": ["red", "cyan"]},
+  "left_name": "ARSENAL",
+  "right_name": "MAN CITY",
+  "seed": 2911,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°7", "lines": [{"t": "ARSENAL", "color": "white"}, {"t": "MAN CITY", "color": "gold"}],
+     "size": 180, "sub": ["Aujourd'hui 17h30 · Emirates Stadium", "Premier League · 12e journée"]},
+    {"type": "duel", "dur": 4.5, "rows": [{"label": "POINTS", "l": 28, "r": 22}, {"label": "BUTS MARQUÉS", "l": 17, "r": 22}, {"label": "BUTS ENCAISSÉS", "l": 7, "r": 14}],
+     "source": "Classement Goal.com (27/11), consulté le 29/11/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "ARSENAL 1er", "color": "red"}, {"t": "CITY 3e", "color": "cyan"}],
+     "box": ["9 V, 1 N, 1 D contre 7 V, 1 N, 3 D", "après 11 journées"], "source": "Goal.com (27/11) et Footeo (29/11), consultés le 29/11/2026"},
+    {"type": "counters", "dur": 3.5, "top": "DERNIER DUEL · 16/08/2026",
+     "items": [{"value": 3, "from": 0, "label": "ARSENAL", "size": 240, "color": "red"}, {"value": 0, "from": 0, "label": "MAN CITY", "size": 240, "color": "cyan"}],
+     "badge": "Community Shield", "source": "Footeo et Goal.com, consultés le 29/11/2026"},
+    {"type": "statement", "dur": 3.0, "lines": [{"t": "CITY :", "color": "cyan"}, {"t": "4 MATCHS", "color": "white"}, {"t": "SANS VICTOIRE", "color": "white"}],
+     "box": ["toutes compétitions"], "source": "Goal.com, au 27/11/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "QUI L'EMPORTE", "color": "white"}, {"t": "À L'EMIRATES ?", "color": "gold"}],
+     "options": [{"label": "ARSENAL", "color": "red"}, {"label": "NUL", "color": "grey"}, {"label": "CITY", "color": "cyan"}],
+     "cta": "Abonne-toi : un prono à chaque gros match"}
+  ]
+}
