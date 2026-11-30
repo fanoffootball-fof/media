@@ -1,0 +1,54 @@
+{
+  "accent": {"split": ["red", "green"]},
+  "seed": 4207,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "LE PROCÈS N°1", "size": 210,
+     "lines": [{"t": "MBAPPÉ", "color": "white"}, {"t": "ACCUSÉ", "color": "red"}],
+     "sub": ["L'Espagne l'attaque.", "Toi, tu rends le verdict."], "pill": "REAL MADRID"},
+    {"type": "statement", "dur": 3.0, "lines": [{"t": "LES FAITS", "color": "white"}, {"t": "REAL 1-2 ALAVÉS", "color": "gold"}],
+     "box": ["Samedi 28/11, au Bernabéu", "Fin d'une série de 10 victoires"],
+     "source": "Foot Mercato et BeFoot, 30/11/2026"},
+    {"type": "custom", "dur": 3.5, "source": "Cadena SER, cité par Foot Mercato et BeFoot, 30/11/2026", "elements": [
+      {"kind": "pill", "t": "L'ACCUSATION · PIÈCE N°1", "color": "red"},
+      {"kind": "spacer", "h": 30},
+      {"kind": "big", "t": "« SON ÉGO", "color": "white", "size": 130, "anim": "pop"},
+      {"kind": "big", "t": "EST DÉMESURÉ »", "color": "red", "size": 130, "anim": "pop"},
+      {"kind": "text", "t": "Un chroniqueur de la Cadena SER", "size": 52, "color": "light"}]},
+    {"type": "custom", "dur": 3.5, "source": "Cadena SER, cité par Foot Mercato, 30/11/2026", "elements": [
+      {"kind": "pill", "t": "L'ACCUSATION · PIÈCE N°2", "color": "red"},
+      {"kind": "spacer", "h": 30},
+      {"kind": "big", "t": "« IL NE COMPREND", "color": "white", "size": 115, "anim": "pop"},
+      {"kind": "big", "t": "PAS LE FOOT", "color": "white", "size": 115, "anim": "pop"},
+      {"kind": "big", "t": "MODERNE »", "color": "red", "size": 115, "anim": "pop"},
+      {"kind": "text", "t": "Un intervenant de la Cadena SER", "size": 52, "color": "light"}]},
+    {"type": "custom", "dur": 3.5, "source": "El Chiringuito, cité par Foot Mercato, 30/11/2026", "elements": [
+      {"kind": "pill", "t": "L'ACCUSATION · PIÈCE N°3", "color": "red"},
+      {"kind": "spacer", "h": 30},
+      {"kind": "big", "t": "« IL FAUDRAIT", "color": "white", "size": 120, "anim": "pop"},
+      {"kind": "big", "t": "VENDRE KYLIAN", "color": "white", "size": 120, "anim": "pop"},
+      {"kind": "big", "t": "MBAPPÉ »", "color": "red", "size": 120, "anim": "pop"},
+      {"kind": "text", "t": "Un intervenant d'El Chiringuito", "size": 52, "color": "light"}]},
+    {"type": "custom", "dur": 3.5, "source": "Stats Foot Mercato, au 30/11/2026", "elements": [
+      {"kind": "pill", "t": "LA DÉFENSE · PIÈCE N°1", "color": "green"},
+      {"kind": "spacer", "h": 20},
+      {"kind": "counter", "value": 20, "size": 300, "color": "green"},
+      {"kind": "big", "t": "BUTS", "color": "white", "size": 120, "anim": "pop"},
+      {"kind": "text", "t": "en 19 matchs avec le Real cette saison", "size": 52, "color": "light"}]},
+    {"type": "custom", "dur": 3.5, "source": "Foot Mercato (feuille de match), 28/11/2026", "elements": [
+      {"kind": "pill", "t": "LA DÉFENSE · PIÈCE N°2", "color": "green"},
+      {"kind": "spacer", "h": 30},
+      {"kind": "big", "t": "SEUL BUTEUR", "color": "green", "size": 130, "anim": "pop"},
+      {"kind": "big", "t": "DU REAL", "color": "white", "size": 130, "anim": "pop"},
+      {"kind": "text", "t": "contre Alavés, samedi", "size": 52, "color": "light"}]},
+    {"type": "custom", "dur": 3.5, "source": "Stats Foot Mercato, au 30/11/2026", "elements": [
+      {"kind": "pill", "t": "LA DÉFENSE · PIÈCE N°3", "color": "green"},
+      {"kind": "spacer", "h": 30},
+      {"kind": "big", "t": "14 BUTS", "color": "green", "size": 150, "anim": "pop"},
+      {"kind": "big", "t": "EN 14 JOURNÉES", "color": "white", "size": 110, "anim": "pop"},
+      {"kind": "text", "t": "de Liga, + 3 passes décisives", "size": 52, "color": "light"}]},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "LE VERDICT ?", "color": "white"}, {"t": "C'EST TOI LE JUGE", "color": "gold"}], "size": 110,
+     "options": [{"label": "COUPABLE", "color": "red"}, {"label": "ACQUITTÉ", "color": "green"}],
+     "cta": "Ton verdict en commentaire"}
+  ]
+}
