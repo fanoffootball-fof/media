@@ -44,7 +44,7 @@ Tableau établi le 06/11/2026 : revérifier un rang ou un chiffre avant de l'uti
 | jour | 12:00 | 18:00 |
 |---|---|---|
 | lundi | stats d'un joueur actuel en forme (`counters` / `progress`) | quiz « devine le joueur » (légende) |
-| mardi | duel (légende vs légende ou légende vs actuel, carrière comparée) | débat « Ballon d'Or volé ? » (`poll`) |
+| mardi | duel (légende vs légende ou légende vs actuel, carrière comparée) | « Le procès » : un joueur sous le feu des critiques (voir plus bas) ; sans critique réelle dans l'actu de la semaine, débat « Ballon d'Or volé ? » (`poll`) |
 | mercredi | actu de la semaine (Ligue des champions, etc.) | « Le 11 à compléter » (nouveau format en test depuis le 18/11/2026, voir plus bas ; remplace « Ce jour-là », en pause) |
 | jeudi | record ou objectif en cours (`progress`) | quiz « devine le joueur » |
 | vendredi | duel entre joueurs actuels | top 3 (`cards` numérotées : records, buts, titres) |
@@ -64,6 +64,20 @@ Une **grosse actu** (record, retraite, blessure officielle, transfert officiel, 
 - **Créneau** : le dernier créneau qui tombe au moins 1 h avant le coup d'envoi (18:00 pour un match à 20:45 ou 21:00, 12:00 pour un coup d'envoi entre 13:00 et 18:59). Coup d'envoi avant 13:00 : pas de pronostic. Au plus un pronostic par jour, pour le plus gros match (équipe de France, puis Espagne, Angleterre ou Portugal, puis club français, puis Real-Barça, puis le reste). Si plusieurs de ces trois sélections jouent le même jour sans la France : d'abord un match entre deux d'entre elles, sinon celle dont le dernier pronostic dans `journal.md` est le plus ancien (ou qui n'en a jamais eu).
 - **Structure** : `title` (pastille « PRONOSTIC », l'affiche en gros, heure et compétition en sous-titre) → `duel` (forme sur les 5 derniers matchs, buts marqués, classement : chiffres vérifiés le jour même) → éventuellement `counters` (confrontations directes) → `poll` « QUI GAGNE ? » à 3 options (équipe 1 / NUL / équipe 2), cta « Ton score exact en commentaire ». Fond `split` aux couleurs des deux équipes, jamais de logo.
 - **Interdit** : cotes, sites de paris, toute incitation à parier.
+
+### Le procès : un joueur sous le feu des critiques (mardi 18:00, ajouté le 30/11/2026 à la demande du propriétaire)
+
+- **Principe** : un joueur critiqué publiquement cette semaine (presse, radio, télé, ancien joueur, entraîneur) est « jugé » : l'accusation (les critiques) contre la défense (ses chiffres), et le spectateur rend le verdict. Premier numéro : Mbappé, le 01/12/2026.
+- **Faits** : chaque citation est reprise mot pour mot d'un article consulté le jour même, et attribuée au média ou à la personne qui l'a dite (pas au média qui l'a relayée) ; si l'auteur n'est pas nommé, écrire « un chroniqueur de… » ou « un intervenant de… ». Une citation peut être raccourcie, jamais reformulée. Les chiffres de la défense sont vérifiés comme pour les stats. Pas de critique sur la vie privée ni de moquerie sur une blessure ; pas de rumeur.
+- **Structure (28 à 32 s, 9 scènes ; plus long que les autres formats, mais toujours sous la minute)** : `accent` `{"split": ["red", "green"]}` (accusation / défense) ;
+  1. `title` (`dur` 2.0) : pastille « LE PROCÈS N°<n> », `lines` « <JOUEUR> » (blanc) / « ACCUSÉ » (rouge), `sub` « L'Espagne l'attaque. » / « Toi, tu rends le verdict. » (adapter le pays ou le média) ;
+  2. `statement` (3.0) : « LES FAITS » + l'événement déclencheur (défaite, contre-performance) ;
+  3. à 5. trois scènes `custom` (3.5 chacune) : pastille rouge « L'ACCUSATION · PIÈCE N°1 » à « N°3 », la citation en gros (`big`, 115 à 130, 2 ou 3 lignes, fin de citation en rouge), l'auteur en `text` ;
+  6. à 8. trois scènes `custom` (3.5 chacune) : pastille verte « LA DÉFENSE · PIÈCE N°1 » à « N°3 », un chiffre ou un fait vérifié en gros (vert), le contexte en `text` ;
+  9. `poll` (4.0) : « LE VERDICT ? » / « C'EST TOI LE JUGE », options COUPABLE (rouge) / ACQUITTÉ (vert), `cta` selon la rotation (abonnement : « Abonne-toi : Le procès chaque mardi »).
+  Modèle : `specs/2026-12-01_1800_proces-1-mbappe.json`.
+- **Légende** : « <Joueur> accusé : <le paradoxe en une phrase>. Coupable ou acquitté ? » + 3 à 5 hashtags dont le joueur. Titre YouTube : « <Joueur> accusé par <qui> : coupable ou acquitté ? Le procès N°<n> #shorts ».
+- Le joueur jugé compte dans la limite de diversité.
 
 ### Le 11 à compléter (mercredi 18:00, en test depuis le 18/11/2026)
 
@@ -118,7 +132,7 @@ Une **grosse actu** (record, retraite, blessure officielle, transfert officiel, 
 - Des débats qui font réagir sans être insultants : Ballon d'Or contesté, meilleur joueur d'une génération, duel de légendes.
 - Toujours finir par une question fermée (2 ou 3 choix) qui pousse au commentaire.
 - **Mot-clé de recherche partout** : le nom du joueur (ou le duel) est écrit en gros dans la 1re scène et ouvre la légende et le titre YouTube. TikTok lit le texte à l'écran et la légende pour classer la vidéo dans sa recherche.
-- **Séries numérotées** (on s'abonne pour voir la suite) : les formats récurrents portent leur numéro dans la pastille de la 1re scène — « CE JOUR-LÀ N°<n> », « BUT REFAIT N°<n> », « CHOIX IMPOSSIBLE N°<n> », « PRONOSTIC N°<n> », « LE 11 À COMPLÉTER N°<n> », avec n = nombre de vidéos de ce format déjà dans `journal.md` + 1.
+- **Séries numérotées** (on s'abonne pour voir la suite) : les formats récurrents portent leur numéro dans la pastille de la 1re scène — « CE JOUR-LÀ N°<n> », « BUT REFAIT N°<n> », « CHOIX IMPOSSIBLE N°<n> », « PRONOSTIC N°<n> », « LE 11 À COMPLÉTER N°<n> », « LE PROCÈS N°<n> », avec n = nombre de vidéos de ce format déjà dans `journal.md` + 1.
 - **Rotation des appels à l'action** (le `cta` de la dernière scène), d'une vidéo à l'autre, dans cet ordre :
   1. **commentaire** : « Ton choix en commentaire », « Ton score exact en commentaire »… (formule variée) ;
   2. **partage** : « Envoie-la à ton pote qui dit le contraire » / « Envoie-la à un fan de <club ou joueur> » ;
