@@ -1,0 +1,17 @@
+{
+  "accent": "red",
+  "seed": 1847,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "QUIZ FOOT", "lines": [{"t": "DEVINE", "color": "white"}, {"t": "LA LÉGENDE", "color": "gold"}],
+     "sub": ["en 3 indices", "Mets pause si tu as trouvé"]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 0, "clues": [["Né à Fuenlabrada", "en 1984"], ["Arrivé à Liverpool en 2007", "24 buts en PL la 1re saison"], ["Buteur en finale", "de l'Euro 2008 et de l'Euro 2012"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 1, "clues": [["Né à Fuenlabrada", "en 1984"], ["Arrivé à Liverpool en 2007", "24 buts en PL la 1re saison"], ["Buteur en finale", "de l'Euro 2008 et de l'Euro 2012"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 2, "clues": [["Né à Fuenlabrada", "en 1984"], ["Arrivé à Liverpool en 2007", "24 buts en PL la 1re saison"], ["Buteur en finale", "de l'Euro 2008 et de l'Euro 2012"]]},
+    {"type": "reveal", "dur": 3.0, "pre": "C'EST…", "lines": ["FERNANDO", "TORRES"], "sub": "38 buts en 110 sélections", "pill": "Champion du monde 2010",
+     "source": "Wikipédia EN, consulté le 30/11/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "TU L'AS TROUVÉ", "color": "white"}, {"t": "À QUEL INDICE ?", "color": "gold"}], "size": 120,
+     "options": [{"label": "1ER", "color": "green"}, {"label": "2E", "color": "blue"}, {"label": "3E", "color": "red"}],
+     "cta": "Abonne-toi : un quiz chaque lundi et jeudi"}
+  ]
+}

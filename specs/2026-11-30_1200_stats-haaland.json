@@ -1,0 +1,22 @@
+{
+  "accent": "blue",
+  "seed": 3011,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "STATS DU LUNDI", "size": 190,
+     "lines": [{"t": "ERLING", "color": "white"}, {"t": "HAALAND", "color": "gold"}],
+     "sub": ["15 buts en 16 matchs", "Saison 2026-27 avec City"], "pill": "MAN CITY"},
+    {"type": "counters", "dur": 4.0, "top": "TOUTES COMPÉTITIONS 2026-27",
+     "items": [{"value": 15, "label": "BUTS", "size": 260, "color": "gold"}, {"value": 16, "label": "MATCHS", "size": 260, "color": "white"}],
+     "badge": "Avec Manchester City", "source": "Stats Foot Mercato, au 30/11/2026"},
+    {"type": "cards", "dur": 4.0, "title": "PAR COMPÉTITION",
+     "items": [["PREMIER LEAGUE", "12 matchs · 10 buts"], ["LIGUE DES CHAMPIONS", "4 matchs · 5 buts"], ["AVEC LA NORVÈGE", "Doublé contre le Danemark le 17/11"]],
+     "source": "Stats Foot Mercato ; FotMob (Norvège), au 30/11/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "EN LIGUE DES", "color": "white"}, {"t": "CHAMPIONS", "color": "white"}, {"t": "PLUS D'UN BUT/MATCH", "color": "gold"}],
+     "box": ["5 buts en 4 matchs", "Prochain match : City – Leeds, mercredi"],
+     "source": "Foot Mercato, au 30/11/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "LE MEILLEUR", "color": "white"}, {"t": "BUTEUR DU MONDE ?", "color": "gold"}], "size": 115,
+     "options": [{"label": "HAALAND", "color": "blue"}, {"label": "MBAPPÉ", "color": "purple"}, {"label": "KANE", "color": "red"}],
+     "cta": "Envoie-la à un fan de City"}
+  ]
+}
