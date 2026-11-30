@@ -1,0 +1,178 @@
+{
+ "accent": "purple",
+ "seed": 1201,
+ "music": "electro",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "MBAPPÉ EN CRISE ?",
+   "size": 200,
+   "lines": [
+    {
+     "t": "MBAPPÉ",
+     "color": "white"
+    },
+    {
+     "t": "20 BUTS",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "…et en Espagne, on parle de le vendre",
+    "Real Madrid · saison 2026-27"
+   ],
+   "pill": "REAL MADRID"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "SAMEDI",
+     "color": "white"
+    },
+    {
+     "t": "REAL 1-2 ALAVÉS",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "Fin d'une série de 10 victoires",
+    "Le Barça passe à 6 points d'avance"
+   ],
+   "source": "Foot Mercato et BeFoot, 30/11/2026"
+  },
+  {
+   "type": "counters",
+   "dur": 4.0,
+   "top": "SON MATCH CONTRE ALAVÉS",
+   "items": [
+    {
+     "value": 1,
+     "label": "BUT",
+     "size": 260,
+     "color": "gold"
+    },
+    {
+     "value": 4,
+     "label": "DRIBBLES RÉUSSIS",
+     "size": 260,
+     "color": "white"
+    }
+   ],
+   "badge": "Le seul but du Real",
+   "source": "Foot Mercato (feuille de match), 28/11/2026"
+  },
+  {
+   "type": "counters",
+   "dur": 4.0,
+   "top": "SA SAISON 2026-27 AVEC LE REAL",
+   "items": [
+    {
+     "value": 20,
+     "label": "BUTS",
+     "size": 260,
+     "color": "gold"
+    },
+    {
+     "value": 19,
+     "label": "MATCHS",
+     "size": 260,
+     "color": "white"
+    }
+   ],
+   "badge": "+ 5 passes décisives",
+   "source": "Stats Foot Mercato, au 30/11/2026"
+  },
+  {
+   "type": "cards",
+   "dur": 4.0,
+   "title": "PAR COMPÉTITION",
+   "items": [
+    [
+     "LIGA",
+     "14 matchs · 14 buts · 3 passes D"
+    ],
+    [
+     "LIGUE DES CHAMPIONS",
+     "5 matchs · 6 buts · 2 passes D"
+    ],
+    [
+     "AU REAL",
+     "Le joueur le plus décisif de la saison"
+    ]
+   ],
+   "source": "Stats Foot Mercato, au 30/11/2026"
+  },
+  {
+   "type": "cards",
+   "dur": 5.0,
+   "title": "CE QU'IL ENTEND EN ESPAGNE",
+   "items": [
+    [
+     "CADENA SER",
+     "« Son égo est démesuré »"
+    ],
+    [
+     "CADENA SER",
+     "« Il ne comprend pas le foot moderne »"
+    ],
+    [
+     "EL CHIRINGUITO",
+     "« Il faudrait vendre Kylian Mbappé »"
+    ]
+   ],
+   "source": "Propos rapportés par Foot Mercato et BeFoot, 30/11/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 4.0,
+   "lines": [
+    {
+     "t": "LE REPROCHE",
+     "color": "white"
+    },
+    {
+     "t": "« IL NE SUFFIT PAS",
+     "color": "gold"
+    },
+    {
+     "t": "DE MARQUER »",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "« Il faut courir et aider l'équipe »",
+    "Mercredi : Real Sociedad – Real Madrid"
+   ],
+   "source": "Cadena SER, cité par BeFoot ; Sport-Flash (programme), 30/11/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 4.0,
+   "lines": [
+    {
+     "t": "LES CRITIQUES",
+     "color": "white"
+    },
+    {
+     "t": "SONT MÉRITÉES ?",
+     "color": "gold"
+    }
+   ],
+   "size": 110,
+   "options": [
+    {
+     "label": "OUI",
+     "color": "green"
+    },
+    {
+     "label": "NON",
+     "color": "red"
+    }
+   ],
+   "cta": "Ton avis en commentaire"
+  }
+ ]
+}
