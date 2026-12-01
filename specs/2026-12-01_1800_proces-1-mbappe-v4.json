@@ -1,0 +1,307 @@
+{
+ "accent": {
+  "split": [
+   "red",
+   "green"
+  ]
+ },
+ "seed": 909,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "LE PROCÈS N°1",
+   "size": 220,
+   "lines": [
+    {
+     "t": "MBAPPÉ",
+     "color": "white"
+    },
+    {
+     "t": "COUPABLE ?",
+     "color": "red"
+    }
+   ],
+   "sub": [
+    "20 buts… et l'Espagne l'accuse",
+    "Toi, tu juges"
+   ]
+  },
+  {
+   "type": "statement",
+   "dur": 2.5,
+   "lines": [
+    {
+     "t": "REAL 1-2 ALAVÉS",
+     "color": "gold"
+    },
+    {
+     "t": "ET TOUT EXPLOSE",
+     "color": "white"
+    }
+   ],
+   "size": 110,
+   "box": [
+    "Samedi, au Bernabéu",
+    "Fin de 10 victoires de suite"
+   ],
+   "source": "Foot Mercato et BeFoot, 30/11/2026"
+  },
+  {
+   "type": "custom",
+   "dur": 3.0,
+   "source": "Cadena SER, cité par Foot Mercato et BeFoot, 30/11/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 1 – 0 DÉFENSE",
+     "color": "red"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "« SON ÉGO",
+     "color": "white",
+     "size": 140,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "EST DÉMESURÉ »",
+     "color": "red",
+     "size": 140,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "Un chroniqueur de la Cadena SER",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 2.5,
+   "source": "Stats Foot Mercato, au 30/11/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 1 – 1 DÉFENSE",
+     "color": "green"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "counter",
+     "value": 20,
+     "size": 300,
+     "color": "green"
+    },
+    {
+     "kind": "big",
+     "t": "BUTS",
+     "color": "white",
+     "size": 130,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "en 19 matchs cette saison",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 3.0,
+   "source": "Cadena SER, cité par Foot Mercato, 30/11/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 2 – 1 DÉFENSE",
+     "color": "red"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "« IL NE COMPREND",
+     "color": "white",
+     "size": 120,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "PAS LE FOOT",
+     "color": "white",
+     "size": 120,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "MODERNE »",
+     "color": "red",
+     "size": 120,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "Un intervenant de la Cadena SER",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 2.5,
+   "source": "Foot Mercato (feuille de match), 28/11/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 2 – 2 DÉFENSE",
+     "color": "green"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "SEUL BUTEUR",
+     "color": "green",
+     "size": 135,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "DU REAL",
+     "color": "white",
+     "size": 135,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "contre Alavés, samedi",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 3.0,
+   "source": "El Chiringuito, cité par Foot Mercato, 30/11/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 3 – 2 DÉFENSE",
+     "color": "red"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "« IL FAUDRAIT",
+     "color": "white",
+     "size": 125,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "VENDRE KYLIAN",
+     "color": "white",
+     "size": 125,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "MBAPPÉ »",
+     "color": "red",
+     "size": 125,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "Un intervenant d'El Chiringuito",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 2.5,
+   "source": "Stats Foot Mercato, au 30/11/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 3 – 3 DÉFENSE",
+     "color": "green"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "14 BUTS",
+     "color": "green",
+     "size": 160,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "EN 14 JOURNÉES",
+     "color": "white",
+     "size": 115,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "de Liga, + 3 passes décisives",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "3 – 3 !",
+     "color": "gold"
+    },
+    {
+     "t": "À TOI DE TRANCHER",
+     "color": "white"
+    }
+   ],
+   "size": 115,
+   "options": [
+    {
+     "label": "COUPABLE",
+     "color": "red"
+    },
+    {
+     "label": "ACQUITTÉ",
+     "color": "green"
+    }
+   ],
+   "cta": "Ton verdict en commentaire"
+  }
+ ]
+}
