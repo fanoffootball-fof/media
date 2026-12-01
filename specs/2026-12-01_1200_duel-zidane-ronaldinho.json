@@ -1,0 +1,19 @@
+{
+  "accent": {"split": ["blue", "green"]},
+  "left_name": "Zidane", "right_name": "Ronaldinho",
+  "seed": 1201,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "lines": [{"t": "ZIDANE", "color": "blue"}, {"t": "VS", "color": "white"}, {"t": "RONALDINHO", "color": "green"}],
+     "size": 165, "sub": ["Le plus grand magicien ?"]},
+    {"type": "duel", "dur": 4.5, "rows": [{"label": "SÉLECTIONS", "l": 108, "r": 97}, {"label": "BUTS EN SÉLECTION", "l": 31, "r": 33}],
+     "source": "FFF.fr (Zidane), Wikipédia EN (Ronaldinho), consultés le 01/12/2026"},
+    {"type": "duel", "dur": 5.0, "rows": [{"label": "COUPES DU MONDE", "l": 1, "r": 1}, {"label": "LIGUES DES CHAMPIONS", "l": 1, "r": 1},
+     {"label": "BALLONS D'OR", "l": 1, "r": 1}], "source": "FFF.fr et Wikipédia EN, consultés le 01/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "CE QUI LES SÉPARE :", "color": "white"}, {"t": "JOUEUR MONDIAL FIFA", "color": "gold"}, {"t": "3 CONTRE 2", "color": "white"}],
+     "box": ["Zidane : 1998, 2000, 2003", "Ronaldinho : 2004, 2005"], "size": 80, "source": "FFF.fr et Wikipédia EN, consultés le 01/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "LE PLUS GRAND", "color": "white"}, {"t": "MAGICIEN ?", "color": "gold"}], "size": 125,
+     "options": [{"label": "ZIDANE", "color": "blue"}, {"label": "RONALDINHO", "color": "green"}],
+     "cta": "Envoie-la à ton pote fan de Ronaldinho"}
+  ]
+}
