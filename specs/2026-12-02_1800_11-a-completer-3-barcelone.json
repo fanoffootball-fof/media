@@ -1,0 +1,33 @@
+{
+  "accent": "blue",
+  "seed": 3109,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "LE 11 À COMPLÉTER N°3", "lines": [{"t": "LE 11 DU", "color": "white"}, {"t": "BARÇA", "color": "gold"}],
+     "size": 210, "sub": ["Il manque un joueur"]},
+    {"type": "pitch", "dur": 6.0, "kicker": "LE 11 À COMPLÉTER", "title": "QUI TU METS ?", "view_from": 0, "att_color": "#A50044",
+     "players": [
+       {"team": "gk", "label": "Valdés", "path": [[50, 12, 0]]},
+       {"team": "att", "label": "Puyol", "path": [[32, 26, 0]]},
+       {"team": "att", "label": "Piqué", "path": [[68, 26, 0]]},
+       {"team": "att", "label": "Alba", "path": [[10, 42, 0]]},
+       {"team": "att", "label": "Alves", "path": [[90, 42, 0]]},
+       {"team": "att", "label": "Busquets", "path": [[50, 52, 0]]},
+       {"team": "att", "label": "Iniesta", "path": [[26, 60, 0]]},
+       {"team": "att", "label": "Xavi", "path": [[74, 60, 0]]},
+       {"team": "att", "label": "Neymar", "path": [[18, 76, 0]]},
+       {"team": "att", "label": "Messi", "path": [[82, 76, 0]]},
+       {"team": "att", "label": "?", "star": true, "path": [[50, 86, 0]]}
+     ],
+     "captions": [[0, "Il manque : l'avant-centre"]],
+     "source": "Onze choisi par Fan of Football · joueurs passés par le club, d'après Wikipédia (liste des joueurs du FC Barcelone)"},
+    {"type": "cards", "dur": 4.0, "title": "LES 3 CANDIDATS",
+     "items": [["SUÁREZ · 198 BUTS", "284 matchs officiels · 2014-2020"],
+               ["ETO'O · 133 BUTS", "202 matchs officiels · 2004-2009"],
+               ["LEWANDOWSKI · 120 BUTS", "4 saisons · 2022-2026"]],
+     "source": "players.fcbarcelona.com et fcbarcelona.com (24/05/2026), consultés le 02/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "TON 9", "color": "white"}, {"t": "DU BARÇA ?", "color": "gold"}],
+     "options": [{"label": "SUÁREZ", "color": "blue"}, {"label": "ETO'O", "color": "gold"}, {"label": "LEWY", "color": "red"}],
+     "cta": "Abonne-toi : Le 11 à compléter chaque mercredi"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "accent": {"split": ["red", "cyan"]},
+  "left_name": "ARSENAL",
+  "right_name": "CITY",
+  "seed": 2412,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "ACTU DE LA SEMAINE", "lines": [{"t": "ARSENAL", "color": "white"}, {"t": "2-2", "color": "gold"}, {"t": "CITY", "color": "white"}],
+     "size": 200, "sub": ["Le choc fou de la Premier League", "Emirates Stadium · 29/11"]},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "4 BUTS", "color": "gold"}, {"t": "UN SCÉNARIO FOU", "color": "white"}],
+     "box": ["Haaland 34e · Havertz 40e", "Fernández 48e · Timber 83e"],
+     "source": "Fiche de match ESPN, consultée le 02/12/2026"},
+    {"type": "counters", "dur": 3.5, "top": "HAALAND ENTRE DANS L'HISTOIRE",
+     "items": [{"value": 5, "from": 0, "label": "MATCHS DE PL DE SUITE OÙ IL MARQUE CONTRE ARSENAL", "size": 260, "color": "gold"}],
+     "chips": [{"label": "4e joueur", "sub": "de l'histoire de la PL", "color": "cyan"}, {"label": "Eric Brook", "sub": "égalé : 2e buteur de City", "color": "blue"}],
+     "source": "mancity.com (compte rendu du 29/11/2026), consulté le 02/12/2026"},
+    {"type": "duel", "dur": 4.0,
+     "rows": [{"label": "POINTS", "l": 29, "r": 23}, {"label": "VICTOIRES", "l": 9, "r": 7}, {"label": "DÉFAITES", "l": 1, "r": 3}],
+     "source": "Classement ESPN après 12 journées, consulté le 02/12/2026"},
+    {"type": "statement", "dur": 3.0, "lines": [{"t": "CITY :", "color": "white"}, {"t": "5 MATCHS DE PL", "color": "gold"}, {"t": "SANS VICTOIRE", "color": "white"}],
+     "box": ["Arsenal garde 6 points d'avance"],
+     "source": "ESPN, consulté le 02/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "ARSENAL", "color": "white"}, {"t": "CHAMPION ?", "color": "gold"}],
+     "options": [{"label": "OUI", "color": "red"}, {"label": "NON", "color": "cyan"}],
+     "cta": "Envoie-la à un fan d'Arsenal"}
+  ]
+}
