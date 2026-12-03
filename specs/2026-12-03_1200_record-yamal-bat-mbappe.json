@@ -1,0 +1,127 @@
+{
+  "accent": "blue",
+  "seed": 2203,
+  "music": "electro",
+  "scenes": [
+    {
+      "type": "title",
+      "dur": 2.0,
+      "kicker": "RECORD BATTU",
+      "lines": [
+        {
+          "t": "YAMAL",
+          "color": "white"
+        },
+        {
+          "t": "EFFACE MBAPPÉ",
+          "color": "gold"
+        }
+      ],
+      "size": 190,
+      "sub": [
+        "42 buts en championnat",
+        "avant ses 20 ans"
+      ]
+    },
+    {
+      "type": "counters",
+      "dur": 4.5,
+      "top": "BUTS EN CHAMPIONNAT AVANT 20 ANS",
+      "items": [
+        {
+          "value": 42,
+          "from": 0,
+          "label": "YAMAL",
+          "size": 220,
+          "color": "gold"
+        },
+        {
+          "value": 41,
+          "from": 0,
+          "label": "MBAPPÉ",
+          "size": 220,
+          "color": "white"
+        }
+      ],
+      "chips": [
+        {
+          "label": "Yamal",
+          "sub": "116 matchs de Liga",
+          "color": "blue"
+        },
+        {
+          "label": "Mbappé",
+          "sub": "79 matchs",
+          "color": "red"
+        }
+      ],
+      "source": "Opta via FootIleDeFrance (03/12/2026) · XXIe siècle, 5 grands championnats"
+    },
+    {
+      "type": "statement",
+      "dur": 3.5,
+      "lines": [
+        {
+          "t": "HIER SOIR",
+          "color": "white"
+        },
+        {
+          "t": "BARÇA 2-1 ATLÉTICO",
+          "color": "gold"
+        }
+      ],
+      "box": [
+        "il provoque le penalty",
+        "puis marque le 2e but"
+      ],
+      "source": "FootIleDeFrance (03/12/2026), consulté le 03/12/2026"
+    },
+    {
+      "type": "cards",
+      "dur": 4.5,
+      "title": "ET CE N'EST PAS FINI",
+      "subtitle": "20 ans le 13 juillet 2027",
+      "items": [
+        [
+          "12 BUTS + 11 PASSES D",
+          "en Liga cette saison"
+        ],
+        [
+          "LE SEUL À 10 + 10",
+          "dans les 5 grands championnats"
+        ],
+        [
+          "14 BUTS EN LDC",
+          "contre 13 pour Mbappé avant 20 ans"
+        ]
+      ],
+      "source": "Opta via FootIleDeFrance (03/12) · La Nouvelle Tribune (30/11/2026)"
+    },
+    {
+      "type": "poll",
+      "dur": 3.5,
+      "lines": [
+        {
+          "t": "IL FINIT À COMBIEN",
+          "color": "white"
+        },
+        {
+          "t": "AVANT SES 20 ANS ?",
+          "color": "gold"
+        }
+      ],
+      "size": 115,
+      "options": [
+        {
+          "label": "MOINS DE 50",
+          "color": "red"
+        },
+        {
+          "label": "50 OU PLUS",
+          "color": "green"
+        }
+      ],
+      "cta": "Ton pronostic en commentaire"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "accent": "cyan",
+  "seed": 2291,
+  "music": "stade",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "QUIZ FOOT", "lines": [{"t": "DEVINE", "color": "white"}, {"t": "LE BALLON D'OR", "color": "gold"}],
+     "size": 190, "sub": ["en 3 indices", "Mets pause si tu as trouvé"]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 0, "clues": [["Né à Naples", "en 1973"], ["Coupe UEFA avec Parme", "puis l'Inter en 2002"], ["Capitaine de l'Italie", "champion du monde 2006"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 1, "clues": [["Né à Naples", "en 1973"], ["Coupe UEFA avec Parme", "puis l'Inter en 2002"], ["Capitaine de l'Italie", "champion du monde 2006"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 2, "clues": [["Né à Naples", "en 1973"], ["Coupe UEFA avec Parme", "puis l'Inter en 2002"], ["Capitaine de l'Italie", "champion du monde 2006"]]},
+    {"type": "reveal", "dur": 3.0, "pre": "C'EST…", "lines": ["FABIO", "CANNAVARO"], "sub": "1er défenseur Joueur mondial FIFA", "pill": "Ballon d'Or 2006",
+     "source": "Britannica, realmadrid.com, consultés le 03/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "IL MÉRITAIT", "color": "white"}, {"t": "SON BALLON D'OR ?", "color": "gold"}], "size": 120,
+     "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+     "cta": "Envoie-la à un pote qui ne l'a pas trouvé"}
+  ]
+}
