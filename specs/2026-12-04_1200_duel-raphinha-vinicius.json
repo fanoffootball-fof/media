@@ -1,0 +1,66 @@
+{
+ "accent": {"split": ["blue", "white"]},
+ "left_name": "Raphinha",
+ "right_name": "Vinícius",
+ "seed": 4412,
+ "music": "samba",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "lines": [
+    {"t": "RAPHINHA", "color": "blue"},
+    {"t": "VS", "color": "gold"},
+    {"t": "VINÍCIUS", "color": "white"}
+   ],
+   "size": 190,
+   "sub": ["23 buts contre 3 : le duel brésilien"]
+  },
+  {
+   "type": "duel",
+   "dur": 5.0,
+   "rows": [
+    {"label": "MATCHS", "l": 18, "r": 16},
+    {"label": "BUTS", "l": 23, "r": 3},
+    {"label": "PASSES DÉCISIVES", "l": 3, "r": 3}
+   ],
+   "source": "Foot Mercato, saison 2026-27 en club, toutes compétitions, consulté le 04/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "RAPHINHA :", "color": "blue"},
+    {"t": "23 BUTS", "color": "gold"},
+    {"t": "EN 18 MATCHS", "color": "white"}
+   ],
+   "box": ["19 en Liga, 4 en Ligue des champions"],
+   "source": "Foot Mercato, saison 2026-27 avec le FC Barcelone, consulté le 04/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "VINÍCIUS :", "color": "white"},
+    {"t": "3 BUTS", "color": "gold"},
+    {"t": "EN 16 MATCHS", "color": "white"}
+   ],
+   "box": ["Mais buteur mercredi à la Real Sociedad (0-4)"],
+   "source": "Foot Mercato (saison 2026-27) et FotMob (match du 02/12), consultés le 04/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE MEILLEUR", "color": "white"},
+    {"t": "BRÉSILIEN ?", "color": "gold"}
+   ],
+   "size": 120,
+   "options": [
+    {"label": "RAPHINHA", "color": "blue"},
+    {"label": "VINÍCIUS", "color": "purple"}
+   ],
+   "cta": "Dis-le en commentaire : Raphinha ou Vini ?"
+  }
+ ]
+}

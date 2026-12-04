@@ -1,0 +1,71 @@
+{
+ "accent": "purple",
+ "seed": 4418,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "TOP 3",
+   "lines": [
+    {"t": "MESSI", "color": "white"},
+    {"t": "RONALDO", "color": "gold"},
+    {"t": "ZARRA", "color": "white"}
+   ],
+   "size": 180,
+   "sub": ["Les rois du but en Liga"]
+  },
+  {
+   "type": "cards",
+   "dur": 5.5,
+   "title": "MEILLEURS BUTEURS",
+   "subtitle": "de l'histoire de la Liga",
+   "numbered": true,
+   "items": [
+    ["LIONEL MESSI", "474 buts · 520 matchs"],
+    ["CRISTIANO RONALDO", "311 buts · 292 matchs"],
+    ["TELMO ZARRA", "251 buts · 277 matchs"]
+   ],
+   "source": "Wikipédia EN (liste des meilleurs buteurs de Liga), consulté le 04/12/2026"
+  },
+  {
+   "type": "counters",
+   "dur": 3.5,
+   "top": "RONALDO, LA MACHINE",
+   "items": [
+    {"value": 311, "from": 0, "label": "BUTS EN 292 MATCHS", "size": 240, "color": "gold"}
+   ],
+   "chips": [
+    {"label": "Ronaldo", "sub": "Real 2009-2018", "color": "purple"},
+    {"label": "Messi", "sub": "Barça 2004-2021", "color": "blue"}
+   ],
+   "source": "Wikipédia EN (liste des meilleurs buteurs de Liga), consulté le 04/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "BENZEMA,", "color": "white"},
+    {"t": "4E AVEC", "color": "white"},
+    {"t": "238 BUTS", "color": "gold"}
+   ],
+   "box": ["Hugo Sánchez 5e avec 234 buts"],
+   "source": "Wikipédia EN (liste des meilleurs buteurs de Liga), consulté le 04/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE ROI", "color": "white"},
+    {"t": "DE LA LIGA ?", "color": "gold"}
+   ],
+   "size": 120,
+   "options": [
+    {"label": "MESSI", "color": "blue"},
+    {"label": "RONALDO", "color": "gold"},
+    {"label": "ZARRA", "color": "red"}
+   ],
+   "cta": "Envoie-la à ton pote qui dit le contraire"
+  }
+ ]
+}
