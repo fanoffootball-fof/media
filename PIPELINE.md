@@ -7,7 +7,7 @@ Le propriétaire n'est jamais nommé (voir « Anonymat » dans les règles perma
 
 ## Campagne
 
-- Du **samedi 7 novembre au vendredi 4 décembre 2026** inclus : **2 vidéos par jour, à 12:00 et 18:00** (heure de Paris). On reste à 2 par jour.
+- Du **samedi 7 novembre 2026 au samedi 4 décembre 2027** inclus (date de fin prolongée le 05/12/2026 à la demande du propriétaire ; pas de production le 05/12/2026 au matin, reprise le jour même) : **2 vidéos par jour, à 12:00 et 18:00** (heure de Paris). On reste à 2 par jour.
 - Objectif : des vidéos **virales** sur le foot, avec **beaucoup de joueurs différents** (pas de joueur favori).
 - **Diversité :** deux joueurs différents chaque jour ; un même joueur au plus **2 fois par semaine** (sauf très grosse actu) ; alterner joueurs actuels et légendes. Vérifier dans `journal.md`.
 - Les vidéos restent courtes (15 à 25 s). Choix du propriétaire : **pas de format long (≥ 1 min) tant que les conditions de monétisation ne sont pas remplies** (10 000 abonnés et 100 000 vues sur 30 jours). D'ici là, tout l'effort va à la croissance : vues, partages et surtout **conversion en abonnés**. Le format long ne démarre ensuite qu'après accord du propriétaire.
@@ -145,7 +145,7 @@ Une **grosse actu** (record, retraite, blessure officielle, transfert officiel, 
 
 ## Procédure (à suivre dans l'ordre)
 
-1. **Date.** Si on est après le 4 décembre 2026 : ne rien produire, prévenir le propriétaire que la campagne est terminée et qu'il peut supprimer la tâche planifiée. Fin.
+1. **Date.** Si on est après le 4 décembre 2027 : ne rien produire, prévenir le propriétaire que la campagne est terminée et qu'il peut supprimer la tâche planifiée. Fin.
 2. **Créneaux libres.** Charger les outils Metricool (ToolSearch `select:mcp__Metricool_Social_Media_Management__getScheduledPosts,mcp__Metricool_Social_Media_Management__createScheduledPost`), puis `getScheduledPosts` (brandId `7925135`, timezone `Europe/Paris`) sur la journée. Un créneau est occupé quand il a déjà son post TikTok à 12:00 ou 18:00 : on le laisse tel quel. S'il a son post TikTok mais pas son post YouTube ou Instagram (à partir du 28/11/2026), programmer seulement le ou les posts manquants avec la même vidéo (fichier indiqué dans `journal.md`). Si tout est déjà programmé sur les trois réseaux : fin. Les republications YouTube de rattrapage à 09:30 (du 07/11 au 10/11) ne comptent pas comme des créneaux. Si l'heure d'un créneau est déjà passée ou à moins de 20 min : le sauter.
 3. **Contexte.** Lire `journal.md` (sujets et joueurs déjà traités : ne pas répéter un sujet ni un quiz, respecter la règle de diversité).
    **Abonnés.** Avec les outils d'analytics Metricool (`getAnalyticsAvailableMetrics` puis `getAnalyticsDataByMetrics`, réseau TikTok), relever le nombre d'abonnés. S'il atteint **10 000**, l'écrire en première ligne du compte rendu (« Seuil des 10 000 abonnés atteint : on peut lancer le format long d'1 minute »), sans rien changer d'autre.
