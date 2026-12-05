@@ -1,0 +1,36 @@
+{
+  "accent": "blue",
+  "seed": 117,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "BUT REFAIT N°4", "size": 200,
+     "lines": [{"t": "DIDIER", "color": "white"}, {"t": "DROGBA", "color": "gold"}],
+     "sub": ["La tête de la 88e", "Finale de la Ligue des champions 2012"]},
+    {"type": "pitch", "dur": 4.5, "kicker": "BUT REFAIT N°4", "title": "DROGBA · 2012", "view_from": 72,
+     "players": [
+      {"team": "def", "path": [[53, 92, 0], [52, 93, 1.2], [51.5, 93.5, 1.8]]},
+      {"team": "def", "path": [[48, 91, 0], [49, 92, 1.2], [49, 92.5, 1.8]]},
+      {"team": "def", "path": [[64, 89, 0], [63, 91, 1.2], [62.5, 92, 1.8]]},
+      {"team": "def", "path": [[42, 88, 0], [43, 89, 1.2], [43, 89.5, 1.8]]},
+      {"team": "def", "path": [[66, 86, 0], [64, 88, 1.2], [63, 89, 1.8]]},
+      {"team": "gk", "label": "Neuer", "path": [[44, 98.5, 0], [46, 98.6, 1.4], [47, 98.7, 1.8]]},
+      {"team": "att", "path": [[45, 87, 0], [46, 90, 1.2], [46, 91, 1.8]]},
+      {"team": "att", "path": [[70, 90, 0], [68, 92, 1.2], [67, 93, 1.8]]},
+      {"team": "att", "label": "Mata", "path": [[98.5, 99.5, 0], [97, 98.5, 0.5], [95, 97, 1.8]]},
+      {"team": "att", "label": "Drogba", "star": true, "path": [[61, 86, 0], [58.5, 91, 0.9], [56.5, 94.5, 1.45], [56, 95, 1.8]]}
+     ],
+     "ball": [[99.2, 99.6, 0], [99.2, 99.6, 0.3], [56.3, 95, 1.45, "air"], [54, 101.2, 1.75]],
+     "goal_t": 1.75,
+     "captions": [[0, "Corner de Mata, côté droit"], [0.9, "Drogba attaque le premier poteau"], [1.45, "Tête puissante !"]],
+     "source": "Reconstitution schématique · d'après UEFA.com et The Scotsman"},
+    {"type": "pitch", "dur": 5.0, "kicker": "AU RALENTI", "title": "DROGBA · 2012", "keep_header": true, "view_from": 72,
+     "speed": 0.6, "t0": 0.2, "replay": true,
+     "source": "Reconstitution schématique · d'après UEFA.com et The Scotsman"},
+    {"type": "statement", "dur": 3.0, "lines": [{"t": "19 MAI 2012", "color": "white"}, {"t": "MUNICH", "color": "gold"}],
+     "box": ["88e minute : Bayern 1-1 Chelsea", "Puis Drogba tire le dernier penalty : 4-3"],
+     "source": "UEFA.com et The Scotsman, consultés le 05/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "SON MOMENT", "color": "white"}, {"t": "LE PLUS FOU ?", "color": "gold"}], "size": 120,
+     "options": [{"label": "LA TÊTE", "color": "blue"}, {"label": "PENALTY", "color": "gold"}],
+     "cta": "Abonne-toi : Le but refait chaque samedi"}
+  ]
+}
