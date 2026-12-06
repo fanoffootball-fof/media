@@ -1,0 +1,17 @@
+{
+  "accent": "purple",
+  "seed": 3141,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "CHOIX IMPOSSIBLE N°4", "lines": [{"t": "HENRY", "color": "gold"}, {"t": "OU MBAPPÉ ?", "color": "white"}],
+     "size": 180, "sub": ["Tu n'en gardes qu'un", "3 manches · légende contre actuel"]},
+    {"type": "poll", "dur": 3.0, "lines": [{"t": "MANCHE 1", "color": "gold"}, {"t": "L'ATTAQUANT", "color": "white"}], "size": 120,
+     "options": [{"label": "HENRY", "color": "blue"}, {"label": "MBAPPÉ", "color": "purple"}], "cta": "Lequel tu gardes ?"},
+    {"type": "poll", "dur": 3.0, "lines": [{"t": "MANCHE 2", "color": "gold"}, {"t": "LE GARDIEN", "color": "white"}], "size": 120,
+     "options": [{"label": "CASILLAS", "color": "cyan"}, {"label": "COURTOIS", "color": "red"}], "cta": "Lequel tu gardes ?"},
+    {"type": "poll", "dur": 3.0, "lines": [{"t": "MANCHE 3", "color": "gold"}, {"t": "LE MILIEU", "color": "white"}], "size": 120,
+     "options": [{"label": "INIESTA", "color": "red"}, {"label": "BELLINGHAM", "color": "gold"}], "cta": "Lequel tu gardes ?"},
+    {"type": "statement", "dur": 4.5, "lines": [{"t": "HENRY OU MBAPPÉ ?", "color": "white"}, {"t": "CASILLAS OU COURTOIS ?", "color": "white"}, {"t": "INIESTA OU BELLINGHAM ?", "color": "gold"}],
+     "box": ["Envoie-la à ton pote", "qui dit le contraire"], "size": 62}
+  ]
+}
