@@ -1,0 +1,22 @@
+{
+  "accent": "orange",
+  "seed": 3127,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "STATS DU LUNDI", "size": 190,
+     "lines": [{"t": "SERHOU", "color": "white"}, {"t": "GUIRASSY", "color": "gold"}],
+     "sub": ["Seul buteur du derby", "Victoire 1-0 contre Schalke"], "pill": "DORTMUND"},
+    {"type": "counters", "dur": 4.0, "top": "TOUTES COMPÉTITIONS 2026-27",
+     "items": [{"value": 9, "label": "BUTS", "size": 260, "color": "gold"}, {"value": 17, "label": "MATCHS", "size": 260, "color": "white"}],
+     "badge": "+ 3 passes décisives", "source": "Stats Foot Mercato, au 07/12/2026"},
+    {"type": "cards", "dur": 4.0, "title": "PAR COMPÉTITION",
+     "items": [["LIGUE DES CHAMPIONS", "5 matchs · 4 buts"], ["BUNDESLIGA", "10 matchs · 4 buts · 2 passes D"], ["COUPE D'ALLEMAGNE", "2 matchs · 1 but · 1 passe D"]],
+     "source": "Stats Foot Mercato, au 07/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "SEUL BUTEUR", "color": "white"}, {"t": "DU DERBY", "color": "white"}, {"t": "CONTRE SCHALKE", "color": "gold"}],
+     "box": ["Dortmund gagne 1-0, le 06/12", "Mercredi : Dortmund – Inter en LdC"],
+     "source": "FotMob et Sport News Africa, consultés le 07/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "IL MARQUE", "color": "white"}, {"t": "CONTRE L'INTER ?", "color": "gold"}], "size": 125,
+     "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+     "cta": "Ton pronostic en commentaire"}
+  ]
+}

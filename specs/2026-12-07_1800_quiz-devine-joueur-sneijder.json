@@ -1,0 +1,17 @@
+{
+  "accent": "purple",
+  "seed": 4417,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "QUIZ FOOT", "lines": [{"t": "DEVINE", "color": "white"}, {"t": "LE JOUEUR", "color": "gold"}],
+     "size": 200, "sub": ["en 3 indices", "Mets pause si tu as trouvé"]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 0, "clues": [["Né à Utrecht", "en 1984"], ["Du Real Madrid à l'Inter", "en 2009"], ["Triplé avec l'Inter", "puis finaliste du Mondial 2010"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 1, "clues": [["Né à Utrecht", "en 1984"], ["Du Real Madrid à l'Inter", "en 2009"], ["Triplé avec l'Inter", "puis finaliste du Mondial 2010"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 2, "clues": [["Né à Utrecht", "en 1984"], ["Du Real Madrid à l'Inter", "en 2009"], ["Triplé avec l'Inter", "puis finaliste du Mondial 2010"]]},
+    {"type": "reveal", "dur": 3.0, "pre": "C'EST…", "lines": ["WESLEY", "SNEIJDER"], "sub": "134 sélections, record des Pays-Bas", "pill": "4e du Ballon d'Or 2010",
+     "source": "Wikipédia EN, inter.it (Hall of Fame), consultés le 07/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "BALLON D'OR 2010", "color": "white"}, {"t": "QUI LE MÉRITAIT ?", "color": "gold"}], "size": 115,
+     "options": [{"label": "MESSI", "color": "blue"}, {"label": "INIESTA", "color": "red"}, {"label": "SNEIJDER", "color": "purple"}],
+     "cta": "Envoie-la à un fan de l'Inter"}
+  ]
+}
