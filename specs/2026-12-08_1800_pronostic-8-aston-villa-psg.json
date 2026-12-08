@@ -1,0 +1,20 @@
+{
+  "accent": {"split": ["purple", "blue"]},
+  "left_name": "VILLA",
+  "right_name": "PSG",
+  "seed": 2812,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°8", "lines": [{"t": "ASTON VILLA", "color": "white"}, {"t": "PSG", "color": "gold"}],
+     "size": 170, "sub": ["Ce soir 21h · Villa Park", "Ligue des champions · 6e journée"]},
+    {"type": "duel", "dur": 4.5, "rows": [{"label": "POINTS", "l": 9, "r": 13}, {"label": "VICTOIRES", "l": 3, "r": 4}, {"label": "DÉFAITES", "l": 2, "r": 0}],
+     "source": "Médiaterranée (03/12) et DAZN (06/12), consultés le 08/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "PSG 2e", "color": "blue"}, {"t": "VILLA 11e", "color": "purple"}],
+     "box": ["après 5 journées", "Paris : 22 buts marqués, 7 encaissés"], "source": "Médiaterranée (03/12) et Sortiraparis (07/12), consultés le 08/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "VILLA PARK :", "color": "purple"}, {"t": "8 MATCHS", "color": "white"}, {"t": "SANS DÉFAITE", "color": "white"}],
+     "box": ["toutes compétitions", "mais 2 défaites de suite en LdC"], "source": "Sortiraparis (07/12) et DAZN (06/12), consultés le 08/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "QUI GAGNE", "color": "white"}, {"t": "À VILLA PARK ?", "color": "gold"}],
+     "options": [{"label": "VILLA", "color": "purple"}, {"label": "NUL", "color": "grey"}, {"label": "PSG", "color": "blue"}],
+     "cta": "Envoie-la à un fan du PSG"}
+  ]
+}

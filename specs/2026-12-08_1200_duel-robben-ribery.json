@@ -1,0 +1,22 @@
+{
+  "accent": {"split": ["orange", "blue"]},
+  "left_name": "Robben", "right_name": "Ribéry",
+  "seed": 812,
+  "music": "stade",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "lines": [{"t": "ROBBEN", "color": "orange"}, {"t": "VS", "color": "white"}, {"t": "RIBÉRY", "color": "blue"}],
+     "size": 185, "sub": ["Le meilleur ailier du Bayern ?"]},
+    {"type": "duel", "dur": 5.0, "rows": [{"label": "MATCHS DE BUNDESLIGA", "l": 201, "r": 273}, {"label": "BUTS EN BUNDESLIGA", "l": 99, "r": 86},
+     {"label": "TITRES DE CHAMPION", "l": 8, "r": 9}],
+     "source": "Bundesliga.com (29/08/2019 et 04/07/2023), DFB Datencenter, consultés le 08/12/2026"},
+    {"type": "statement", "dur": 4.0, "lines": [{"t": "FINALE 2013", "color": "gold"}, {"t": "PASSE DE RIBÉRY", "color": "blue"}, {"t": "BUT DE ROBBEN", "color": "orange"}],
+     "box": ["Bayern 2-1 Dortmund, à Wembley", "le but de la victoire à la 89e"], "size": 95,
+     "source": "Bundesliga.com (04/07/2023), consulté le 08/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "RIBÉRY :", "color": "blue"}, {"t": "3e DU", "color": "white"}, {"t": "BALLON D'OR 2013", "color": "gold"}],
+     "box": ["derrière Cristiano Ronaldo et Messi"], "size": 100,
+     "source": "Bundesliga.com (29/08/2019 et 04/07/2023), consulté le 08/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "LE PLUS GRAND", "color": "white"}, {"t": "AILIER DU BAYERN ?", "color": "gold"}], "size": 115,
+     "options": [{"label": "ROBBEN", "color": "orange"}, {"label": "RIBÉRY", "color": "blue"}],
+     "cta": "Robben ou Ribéry ? Dis-le en commentaire"}
+  ]
+}
