@@ -1,0 +1,34 @@
+{
+  "accent": "red",
+  "seed": 4417,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "LE 11 À COMPLÉTER N°4", "lines": [{"t": "LE 11 DU", "color": "white"}, {"t": "PSG", "color": "gold"}],
+     "size": 220, "sub": ["Il manque un joueur"]},
+    {"type": "pitch", "dur": 6.0, "kicker": "LE 11 À COMPLÉTER", "title": "QUI TU METS ?", "view_from": 0, "att_color": "#1F4E9C",
+     "players": [
+       {"team": "gk", "label": "Lama", "path": [[50, 12, 0]]},
+       {"team": "att", "label": "Marquinhos", "path": [[32, 26, 0]]},
+       {"team": "att", "label": "T. Silva", "path": [[68, 26, 0]]},
+       {"team": "att", "label": "N. Mendes", "path": [[10, 42, 0]]},
+       {"team": "att", "label": "Hakimi", "path": [[90, 42, 0]]},
+       {"team": "att", "label": "Motta", "path": [[50, 52, 0]]},
+       {"team": "att", "label": "Verratti", "path": [[26, 60, 0]]},
+       {"team": "att", "label": "Raí", "path": [[74, 60, 0]]},
+       {"team": "att", "label": "?", "star": true, "path": [[18, 76, 0]]},
+       {"team": "att", "label": "Mbappé", "path": [[82, 76, 0]]},
+       {"team": "att", "label": "Ibrahimović", "path": [[50, 86, 0]]}
+     ],
+     "captions": [[0, "Il manque : l'ailier gauche"]],
+     "source": "Onze choisi par Fan of Football · joueurs passés par le club, d'après Wikipédia (liste des joueurs du PSG)"},
+    {"type": "cards", "dur": 4.0, "title": "LES 3 CANDIDATS",
+     "items": [["NEYMAR · 118 BUTS", "173 matchs · 2017-2023"],
+               ["GINOLA · 44 BUTS", "158 matchs · 1992-1995"],
+               ["RONALDINHO · 25 BUTS", "77 matchs · 2001-2003"]],
+     "source": "Wikipédia (liste des joueurs du PSG, à jour 2024-25), consultée le 09/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "TON AILIER GAUCHE", "color": "white"}, {"t": "DU PSG ?", "color": "gold"}],
+     "size": 115,
+     "options": [{"label": "NEYMAR", "color": "blue"}, {"label": "GINOLA", "color": "gold"}, {"label": "RONALDINHO", "color": "red"}],
+     "cta": "Ton ailier gauche en commentaire"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "accent": {"split": ["blue", "red"]},
+  "left_name": "STUTTGART",
+  "right_name": "LILLE",
+  "seed": 9126,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°9", "lines": [{"t": "STUTTGART", "color": "white"}, {"t": "LILLE", "color": "gold"}],
+     "size": 180, "sub": ["Ce soir 21h · Stuttgart", "Ligue des champions · 6e journée"]},
+    {"type": "duel", "dur": 4.5, "rows": [{"label": "POINTS", "l": 7, "r": 4}, {"label": "VICTOIRES", "l": 2, "r": 1}, {"label": "BUTS ENCAISSÉS", "l": 6, "r": 11}],
+     "source": "Classement de la phase de ligue après 5 journées, bundesliga.com, consulté le 09/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "LILLE A BATTU", "color": "white"}, {"t": "LE BAYERN", "color": "red"}],
+     "box": ["2-1 le 25 novembre", "sa 1re victoire en LdC cette saison"], "source": "Médiaterranée (03/12/2026), consulté le 09/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "STUTTGART 17e", "color": "white"}, {"t": "LILLE 29e", "color": "red"}],
+     "box": ["après 5 journées", "3 points d'écart"], "source": "bundesliga.com (classement), consulté le 09/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "QUI GAGNE", "color": "white"}, {"t": "À STUTTGART ?", "color": "gold"}],
+     "options": [{"label": "VFB", "color": "blue"}, {"label": "NUL", "color": "grey"}, {"label": "LILLE", "color": "red"}],
+     "cta": "Abonne-toi : un prono à chaque gros match"}
+  ]
+}
