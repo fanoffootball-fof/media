@@ -1,0 +1,17 @@
+{
+  "accent": "red",
+  "seed": 7734,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 1.8, "kicker": "QUIZ FOOT", "lines": [{"t": "DEVINE", "color": "white"}, {"t": "LE JOUEUR", "color": "gold"}],
+     "size": 200, "sub": ["Légende de Premier League", "3 indices, mets pause si tu as trouvé"]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 0, "clues": [["Né en 1977", "passé par Monaco et la Juventus"], ["4 fois meilleur buteur", "de Premier League"], ["Champion du monde 1998", "et champion d'Europe 2000"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 1, "clues": [["Né en 1977", "passé par Monaco et la Juventus"], ["4 fois meilleur buteur", "de Premier League"], ["Champion du monde 1998", "et champion d'Europe 2000"]]},
+    {"type": "quiz_clue", "dur": 4.0, "index": 2, "clues": [["Né en 1977", "passé par Monaco et la Juventus"], ["4 fois meilleur buteur", "de Premier League"], ["Champion du monde 1998", "et champion d'Europe 2000"]]},
+    {"type": "reveal", "dur": 3.0, "pre": "C'EST…", "lines": ["THIERRY", "HENRY"], "sub": "228 buts, record d'Arsenal", "pill": "51 buts en 123 sélections",
+     "source": "FFF.fr (fiche joueur), arsenal.com, consultés le 10/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "LE MEILLEUR FRANÇAIS", "color": "white"}, {"t": "DE PREMIER LEAGUE ?", "color": "gold"}], "size": 110,
+     "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+     "cta": "Abonne-toi : un quiz chaque lundi et jeudi"}
+  ]
+}

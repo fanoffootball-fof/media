@@ -1,0 +1,21 @@
+{
+  "accent": "cyan",
+  "seed": 6181,
+  "music": "stade",
+  "scenes": [
+    {"type": "title", "dur": 1.8, "kicker": "OBJECTIF RECORD", "lines": [{"t": "HAALAND", "color": "white"}, {"t": "180 BUTS", "color": "gold"}],
+     "size": 200, "sub": ["Le record d'Agüero en vue"]},
+    {"type": "progress", "dur": 4.5, "top": "BUTS AVEC MANCHESTER CITY", "value": 180, "from": 120, "label": "BUTS",
+     "target": 260, "big": "ENCORE 80", "sub": "Record du club : Agüero, 260 buts",
+     "source": "mancity.com (02/12/2026) + buts du 05/12 et du 08/12 (ESPN, theScore), consultés le 10/12/2026"},
+    {"type": "duel", "dur": 4.5, "left": "HAALAND", "right": "AGÜERO",
+     "rows": [{"label": "BUTS AVEC CITY", "l": 180, "r": 260}, {"label": "MATCHS", "l": 218, "r": 390}],
+     "source": "mancity.com (02/12/2026), ESPN et theScore (05 et 08/12/2026), consultés le 10/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "DÉJÀ 2e", "color": "gold"}, {"t": "DE L'HISTOIRE", "color": "white"}, {"t": "DE CITY", "color": "cyan"}],
+     "box": ["Eric Brook dépassé (177) le 2 décembre", "puis un but à Brentford et à Barcelone"], "size": 100,
+     "source": "mancity.com (02/12/2026), Vavel (05/12), ESPN (08/12/2026), consultés le 10/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "IL BAT AGÜERO", "color": "white"}, {"t": "QUAND ?", "color": "gold"}], "size": 125,
+     "options": [{"label": "2027-28", "color": "cyan"}, {"label": "2028-29", "color": "blue"}, {"label": "JAMAIS", "color": "red"}],
+     "cta": "Envoie-la à un fan de City"}
+  ]
+}
