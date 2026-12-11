@@ -1,0 +1,66 @@
+{
+ "accent": {"split": ["red", "blue"]},
+ "left_name": "Olise",
+ "right_name": "Yamal",
+ "seed": 4431,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "lines": [
+    {"t": "OLISE", "color": "red"},
+    {"t": "VS", "color": "gold"},
+    {"t": "YAMAL", "color": "blue"}
+   ],
+   "size": 200,
+   "sub": ["Le duel des ailiers stars"]
+  },
+  {
+   "type": "duel",
+   "dur": 5.0,
+   "rows": [
+    {"label": "MATCHS", "l": 11, "r": 15},
+    {"label": "BUTS", "l": 7, "r": 12},
+    {"label": "PASSES DÉCISIVES", "l": 3, "r": 11}
+   ],
+   "source": "FotMob, Bundesliga et Liga 2026-27, consulté le 11/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "YAMAL :", "color": "blue"},
+    {"t": "23 BUTS + PASSES", "color": "gold"},
+    {"t": "EN 15 MATCHS", "color": "white"}
+   ],
+   "box": ["12 buts et 11 passes décisives en Liga"],
+   "source": "FotMob, Liga 2026-27, consulté le 11/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "OLISE :", "color": "red"},
+    {"t": "10 EN 11 MATCHS", "color": "gold"},
+    {"t": "ET BUTEUR MARDI", "color": "white"}
+   ],
+   "box": ["7 buts, 3 passes décisives en Bundesliga", "But contre le Slavia Prague en LdC"],
+   "source": "FotMob, Bundesliga 2026-27 et match du 08/12, consulté le 11/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE MEILLEUR", "color": "white"},
+    {"t": "AILIER DU MONDE ?", "color": "gold"}
+   ],
+   "size": 110,
+   "options": [
+    {"label": "OLISE", "color": "red"},
+    {"label": "YAMAL", "color": "blue"}
+   ],
+   "cta": "Ton vote en commentaire : Olise ou Yamal ?"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "accent": "cyan",
+ "seed": 4437,
+ "music": "electro",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "TOP 3",
+   "lines": [
+    {"t": "ONNIS", "color": "white"},
+    {"t": "LACOMBE", "color": "gold"},
+    {"t": "REVELLI", "color": "white"}
+   ],
+   "size": 180,
+   "sub": ["Les rois du but en Ligue 1"]
+  },
+  {
+   "type": "cards",
+   "dur": 5.5,
+   "title": "MEILLEURS BUTEURS",
+   "subtitle": "de l'histoire de la Ligue 1",
+   "numbered": true,
+   "items": [
+    ["DELIO ONNIS", "299 buts · Reims, Monaco, Tours, Toulon"],
+    ["BERNARD LACOMBE", "255 buts · Lyon, Saint-Étienne, Bordeaux"],
+    ["HERVÉ REVELLI", "216 buts · Saint-Étienne, Nice"]
+   ],
+   "source": "Ligue1.com (17/05/2026), consulté le 11/12/2026"
+  },
+  {
+   "type": "counters",
+   "dur": 3.5,
+   "top": "ONNIS, LE RECORD",
+   "items": [
+    {"value": 299, "from": 0, "label": "BUTS EN 449 MATCHS", "size": 240, "color": "gold"}
+   ],
+   "chips": [
+    {"label": "157 buts", "sub": "avec Monaco", "color": "red"}
+   ],
+   "source": "RSSSF (matchs et buts par club), consulté le 11/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "MBAPPÉ,", "color": "white"},
+    {"t": "7E AVEC", "color": "white"},
+    {"t": "191 BUTS", "color": "gold"}
+   ],
+   "box": ["Encore 108 buts derrière Onnis"],
+   "source": "Ligue1.com (17/05/2026), consulté le 11/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE ROI", "color": "white"},
+    {"t": "DE LA LIGUE 1 ?", "color": "gold"}
+   ],
+   "size": 115,
+   "options": [
+    {"label": "ONNIS", "color": "red"},
+    {"label": "LACOMBE", "color": "blue"},
+    {"label": "REVELLI", "color": "green"}
+   ],
+   "cta": "Envoie-la à un fan de Ligue 1 qui ne les connaît pas"
+  }
+ ]
+}
