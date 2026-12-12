@@ -1,0 +1,22 @@
+{
+  "accent": {"split": ["cyan", "blue"]},
+  "left_name": "CITY",
+  "right_name": "CHELSEA",
+  "seed": 1212,
+  "music": "stade",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°10", "lines": [{"t": "MAN CITY", "color": "white"}, {"t": "CHELSEA", "color": "gold"}],
+     "size": 180, "sub": ["Ce soir 18h30 · Etihad Stadium", "Premier League"]},
+    {"type": "duel", "dur": 4.5, "rows": [{"label": "POINTS", "l": 27, "r": 22}, {"label": "BUTS MARQUÉS", "l": 27, "r": 27}, {"label": "BUTS ENCAISSÉS", "l": 17, "r": 24}],
+     "source": "Classement Football Web Pages (06/12) et Squawka (11/12), consultés le 12/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "CITY 2e", "color": "cyan"}, {"t": "CHELSEA 7e", "color": "blue"}],
+     "box": ["après 14 journées", "City : 1 victoire sur ses 7 derniers matchs de PL"], "source": "Football Web Pages et The Analyst (11/12), consultés le 12/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "CHELSEA :", "color": "blue"}, {"t": "2 VICTOIRES", "color": "white"}, {"t": "DE SUITE", "color": "white"}],
+     "box": ["2-1 contre Crystal Palace", "puis 3-0 contre Liverpool"], "source": "Squawka (11/12), consulté le 12/12/2026"},
+    {"type": "counters", "dur": 3.5, "top": "CITY CONTRE CHELSEA EN PL", "items": [{"value": 10, "from": 0, "label": "MATCHS SANS DÉFAITE", "size": 300, "color": "cyan"}],
+     "badge": "7 victoires · 3 nuls", "source": "The Analyst (11/12), consulté le 12/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "TON PRONO", "color": "white"}, {"t": "POUR CE SOIR ?", "color": "gold"}],
+     "options": [{"label": "CITY", "color": "cyan"}, {"label": "NUL", "color": "grey"}, {"label": "CHELSEA", "color": "blue"}],
+     "cta": "Abonne-toi : un pronostic à chaque gros match"}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "accent": "red",
+  "seed": 2010,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "BUT REFAIT N°5", "size": 200,
+     "lines": [{"t": "ANDRÉS", "color": "white"}, {"t": "INIESTA", "color": "gold"}],
+     "sub": ["Le but de la 116e", "Finale de la Coupe du monde 2010"]},
+    {"type": "pitch", "dur": 4.5, "kicker": "BUT REFAIT N°5", "title": "INIESTA · 2010", "view_from": 60,
+     "players": [
+      {"team": "def", "path": [[52, 86, 0], [54, 87, 1.2], [55, 88, 2.0]]},
+      {"team": "def", "path": [[44, 88, 0], [46, 89, 1.2], [47, 90, 2.0]]},
+      {"team": "def", "path": [[74, 84, 0], [72, 86, 1.2], [71, 87, 2.0]]},
+      {"team": "def", "path": [[54, 75, 0], [53, 76, 1.0], [52, 77, 2.0]]},
+      {"team": "gk", "label": "Stekelenburg", "path": [[50, 98, 0], [53, 97.5, 1.4], [54, 97.5, 2.2]]},
+      {"team": "att", "label": "Fàbregas", "path": [[44, 76, 0], [45, 77, 0.6], [46, 79, 2.0]]},
+      {"team": "att", "path": [[36, 82, 0], [38, 85, 1.2], [39, 87, 2.0]]},
+      {"team": "att", "label": "Iniesta", "star": true, "path": [[60, 80, 0], [62, 85, 0.9], [63, 87.5, 1.3], [63.5, 88, 2.2]]}
+     ],
+     "ball": [[45, 77, 0], [45, 77, 0.6], [62.5, 87.5, 1.3], [63.3, 88.2, 1.7], [45.8, 101.2, 2.2]],
+     "goal_t": 2.2,
+     "captions": [[0, "Fàbregas lance Iniesta"], [1.3, "Un contrôle..."], [1.7, "Frappe croisée !"]],
+     "source": "Reconstitution schématique · d'après UEFA.com et RTÉ"},
+    {"type": "pitch", "dur": 5.0, "kicker": "AU RALENTI", "title": "INIESTA · 2010", "keep_header": true, "view_from": 60,
+     "speed": 0.6, "t0": 0.4, "replay": true,
+     "source": "Reconstitution schématique · d'après UEFA.com et RTÉ"},
+    {"type": "statement", "dur": 3.0, "lines": [{"t": "11 JUILLET 2010", "color": "white"}, {"t": "JOHANNESBURG", "color": "gold"}],
+     "box": ["116e minute : Pays-Bas 0-1 Espagne", "1re Coupe du monde de l'Espagne"],
+     "source": "UEFA.com, RTÉ et FIFA, consultés le 12/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "LE BUT REFAIT", "color": "white"}, {"t": "LE PLUS MYTHIQUE ?", "color": "gold"}], "size": 115,
+     "options": [{"label": "INIESTA", "color": "red"}, {"label": "DROGBA", "color": "blue"}, {"label": "VAN BASTEN", "color": "orange"}],
+     "cta": "Ton choix en commentaire"}
+  ]
+}
