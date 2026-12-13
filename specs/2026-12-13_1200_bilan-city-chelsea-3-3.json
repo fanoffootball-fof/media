@@ -1,0 +1,143 @@
+{
+  "accent": "purple",
+  "seed": 1313,
+  "music": "epique",
+  "scenes": [
+    {
+      "type": "title",
+      "dur": 2.0,
+      "kicker": "BILAN DU WEEK-END",
+      "size": 190,
+      "lines": [
+        {
+          "t": "CITY 3-3",
+          "color": "white"
+        },
+        {
+          "t": "CHELSEA",
+          "color": "gold"
+        }
+      ],
+      "sub": [
+        "Haaland, Palmer… et Colwill x2",
+        "Premier League, samedi"
+      ],
+      "pill": "6 BUTS · 2 VAR"
+    },
+    {
+      "type": "cards",
+      "dur": 3.0,
+      "title": "LE FILM DU MATCH",
+      "items": [
+        [
+          "20e COLWILL",
+          "0-1 pour Chelsea"
+        ],
+        [
+          "52e HAALAND",
+          "1-1"
+        ],
+        [
+          "62e NDIAYE",
+          "2-1 pour City"
+        ]
+      ],
+      "source": "ESPN, fiche du match du 12/12/2026, consultée le 13/12/2026"
+    },
+    {
+      "type": "cards",
+      "dur": 3.5,
+      "title": "LA FOLLE FIN",
+      "items": [
+        [
+          "74e ROGERS",
+          "2-2"
+        ],
+        [
+          "78e PALMER",
+          "2-3, validé après VAR"
+        ],
+        [
+          "84e COLWILL c.s.c.",
+          "3-3 !"
+        ]
+      ],
+      "source": "ESPN, fiche du match du 12/12/2026, consultée le 13/12/2026"
+    },
+    {
+      "type": "statement",
+      "dur": 3.5,
+      "lines": [
+        {
+          "t": "COLWILL",
+          "color": "gold"
+        },
+        {
+          "t": "BUTEUR",
+          "color": "white"
+        },
+        {
+          "t": "DES DEUX CÔTÉS",
+          "color": "white"
+        }
+      ],
+      "box": [
+        "20e : il ouvre le score pour Chelsea",
+        "84e : contre son camp, après VAR"
+      ],
+      "source": "ESPN, fiche du match du 12/12/2026, consultée le 13/12/2026"
+    },
+    {
+      "type": "statement",
+      "dur": 4.0,
+      "lines": [
+        {
+          "t": "CITY :",
+          "color": "white"
+        },
+        {
+          "t": "1 VICTOIRE",
+          "color": "gold"
+        },
+        {
+          "t": "EN 8 MATCHS DE PL",
+          "color": "white"
+        }
+      ],
+      "box": [
+        "Arsenal 31 pts, City 28, Chelsea 23 (7e)",
+        "Arsenal reçoit Bournemouth ce dimanche"
+      ],
+      "source": "ESPN (fiche et classement), consultés le 13/12/2026"
+    },
+    {
+      "type": "poll",
+      "dur": 4.0,
+      "lines": [
+        {
+          "t": "LE HÉROS",
+          "color": "white"
+        },
+        {
+          "t": "DU MATCH ?",
+          "color": "gold"
+        }
+      ],
+      "options": [
+        {
+          "label": "PALMER",
+          "color": "blue"
+        },
+        {
+          "label": "HAALAND",
+          "color": "cyan"
+        },
+        {
+          "label": "COLWILL",
+          "color": "purple"
+        }
+      ],
+      "cta": "Envoie-la à un fan de Chelsea"
+    }
+  ]
+}

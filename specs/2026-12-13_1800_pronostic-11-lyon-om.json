@@ -1,0 +1,25 @@
+{
+  "accent": {"split": ["red", "cyan"]},
+  "left_name": "OL",
+  "right_name": "OM",
+  "seed": 1318,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°11", "size": 170,
+     "lines": [{"t": "LYON", "color": "white"}, {"t": "MARSEILLE", "color": "gold"}],
+     "sub": ["Ce soir 20h45 · Groupama Stadium", "Ligue 1, l'Olympico"]},
+    {"type": "duel", "dur": 4.5, "rows": [{"label": "POINTS", "l": 23, "r": 24}, {"label": "VICTOIRES", "l": 7, "r": 8}, {"label": "DIFFÉRENCE DE BUTS", "l": 6, "r": 10}],
+     "source": "Classement Topmercato (11/12/2026, après 13 journées), consulté le 13/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "OM 2e", "color": "cyan"}, {"t": "OL 4e", "color": "red"}],
+     "box": ["1 point d'écart avant ce soir", "Le PSG en tête avec 32 points"],
+     "source": "Topmercato (11/12/2026), consulté le 13/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "L'OM :", "color": "cyan"}, {"t": "0 MATCH NUL", "color": "white"}, {"t": "EN 13 JOURNÉES", "color": "white"}],
+     "box": ["8 victoires, 5 défaites en Ligue 1", "Gouiri : 9 buts en championnat"],
+     "source": "Topmercato (11/12/2026), consulté le 13/12/2026"},
+    {"type": "counters", "dur": 3.5, "top": "LES 5 DERNIERS OL – OM", "items": [{"value": 5, "from": 0, "label": "MATCHS À 1 BUT D'ÉCART", "size": 300, "color": "gold"}],
+     "badge": "Le dernier : OM 3-2 OL (01/03/2026)", "source": "Topmercato (11/12/2026), consulté le 13/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "TON PRONO", "color": "white"}, {"t": "POUR L'OLYMPICO ?", "color": "gold"}], "size": 120,
+     "options": [{"label": "OL", "color": "red"}, {"label": "NUL", "color": "grey"}, {"label": "OM", "color": "cyan"}],
+     "cta": "Abonne-toi pour le prochain prono"}
+  ]
+}
