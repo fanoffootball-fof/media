@@ -1,0 +1,122 @@
+{
+ "accent": "cyan",
+ "seed": 5562,
+ "music": "samba",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "QUIZ FOOT",
+   "lines": [
+    {
+     "t": "DEVINE",
+     "color": "white"
+    },
+    {
+     "t": "LE JOUEUR",
+     "color": "gold"
+    }
+   ],
+   "size": 200,
+   "sub": [
+    "17 buts en une seule Coupe d'Europe",
+    "3 indices, mets pause si tu as trouvé"
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 0,
+   "clues": [
+    [
+     "Né en 1986",
+     "à Santa Marta"
+    ],
+    [
+     "17 buts en Ligue Europa",
+     "record en 2011, avec Porto"
+    ],
+    [
+     "Ligue Europa 2012",
+     "avec l'Atlético de Madrid"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 1,
+   "clues": [
+    [
+     "Né en 1986",
+     "à Santa Marta"
+    ],
+    [
+     "17 buts en Ligue Europa",
+     "record en 2011, avec Porto"
+    ],
+    [
+     "Ligue Europa 2012",
+     "avec l'Atlético de Madrid"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 2,
+   "clues": [
+    [
+     "Né en 1986",
+     "à Santa Marta"
+    ],
+    [
+     "17 buts en Ligue Europa",
+     "record en 2011, avec Porto"
+    ],
+    [
+     "Ligue Europa 2012",
+     "avec l'Atlético de Madrid"
+    ]
+   ]
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "pre": "C'EST…",
+   "lines": [
+    "RADAMEL",
+    "FALCAO"
+   ],
+   "sub": "36 buts, record de la Colombie",
+   "pill": "5e du Ballon d'Or 2012",
+   "source": "UEFA.com, Wikipédia EN, consultés le 14/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "AU TOP, IL ÉTAIT",
+     "color": "white"
+    },
+    {
+     "t": "LE MEILLEUR 9 ?",
+     "color": "gold"
+    }
+   ],
+   "size": 115,
+   "options": [
+    {
+     "label": "OUI",
+     "color": "green"
+    },
+    {
+     "label": "NON",
+     "color": "red"
+    }
+   ],
+   "cta": "Envoie-la à ton pote qui l'avait oublié"
+  }
+ ]
+}
