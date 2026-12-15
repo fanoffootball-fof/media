@@ -1,0 +1,301 @@
+{
+ "accent": {
+  "split": [
+   "red",
+   "green"
+  ]
+ },
+ "seed": 1518,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "LE PROCÈS N°2",
+   "size": 215,
+   "lines": [
+    {
+     "t": "BARCOLA",
+     "color": "white"
+    },
+    {
+     "t": "COUPABLE ?",
+     "color": "red"
+    }
+   ],
+   "sub": [
+    "L'Angleterre l'accuse",
+    "Toi, tu juges"
+   ]
+  },
+  {
+   "type": "statement",
+   "dur": 2.5,
+   "size": 105,
+   "lines": [
+    {
+     "t": "CHELSEA 3-0 LIVERPOOL",
+     "color": "gold"
+    },
+    {
+     "t": "BARCOLA EXPULSÉ",
+     "color": "white"
+    }
+   ],
+   "box": [
+    "Deux jaunes, dehors à la 60e",
+    "De retour de suspension mercredi"
+   ],
+   "source": "TopMercato (05/12), The False 9 (15/12/2026)"
+  },
+  {
+   "type": "custom",
+   "dur": 3.0,
+   "source": "TopMercato, 05/12/2026, consulté le 15/12/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 1 – 0 DÉFENSE",
+     "color": "red"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "« CE N'EST PAS",
+     "color": "white",
+     "size": 130,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "INTELLIGENT »",
+     "color": "red",
+     "size": 130,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "Andoni Iraola, son entraîneur",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 2.5,
+   "source": "Sports Illustrated, 06/12/2026, consulté le 15/12/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 1 – 1 DÉFENSE",
+     "color": "green"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "BUT À LA 95e",
+     "color": "green",
+     "size": 135,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "LIVERPOOL GAGNE",
+     "color": "white",
+     "size": 110,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "2-1 contre Sunderland, le 2 décembre",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 3.0,
+   "source": "TopMercato, 05/12/2026, consulté le 15/12/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 2 – 1 DÉFENSE",
+     "color": "red"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "« IL SEMBLAIT",
+     "color": "white",
+     "size": 125,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "COMPLÈTEMENT",
+     "color": "white",
+     "size": 125,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "PERDU »",
+     "color": "red",
+     "size": 125,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "Steve McManaman, ex-Liverpool",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 2.5,
+   "source": "Foot Mercato, 02/12/2026, consulté le 15/12/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 2 – 2 DÉFENSE",
+     "color": "green"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "UN TRIPLÉ",
+     "color": "green",
+     "size": 150,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "EN LIGUE DES CHAMPIONS",
+     "color": "white",
+     "size": 90,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "contre le LASK, le 14 octobre",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 3.0,
+   "source": "Stats FotMob, consultées le 15/12/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 3 – 2 DÉFENSE",
+     "color": "red"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "21 TIRS",
+     "color": "white",
+     "size": 150,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "2 CADRÉS",
+     "color": "red",
+     "size": 150,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "en Premier League, pour 1 seul but",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "dur": 2.5,
+   "source": "UEFA.com et FotMob, consultés le 15/12/2026",
+   "elements": [
+    {
+     "kind": "pill",
+     "t": "ACCUSATION 3 – 3 DÉFENSE",
+     "color": "green"
+    },
+    {
+     "kind": "spacer",
+     "h": 25
+    },
+    {
+     "kind": "big",
+     "t": "4 BUTS",
+     "color": "green",
+     "size": 150,
+     "anim": "zoom"
+    },
+    {
+     "kind": "big",
+     "t": "5 PASSES D",
+     "color": "white",
+     "size": 130,
+     "anim": "zoom"
+    },
+    {
+     "kind": "text",
+     "t": "en 20 matchs avec Liverpool",
+     "size": 52,
+     "color": "light"
+    }
+   ]
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "size": 115,
+   "lines": [
+    {
+     "t": "3 – 3 !",
+     "color": "gold"
+    },
+    {
+     "t": "TON VERDICT ?",
+     "color": "white"
+    }
+   ],
+   "options": [
+    {
+     "label": "COUPABLE",
+     "color": "red"
+    },
+    {
+     "label": "ACQUITTÉ",
+     "color": "green"
+    }
+   ],
+   "cta": "Envoie-la à un fan de Liverpool"
+  }
+ ]
+}

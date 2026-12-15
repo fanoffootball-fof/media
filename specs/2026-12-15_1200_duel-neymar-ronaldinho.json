@@ -1,0 +1,132 @@
+{
+ "accent": {
+  "split": [
+   "green",
+   "gold"
+  ]
+ },
+ "left_name": "Neymar",
+ "right_name": "Ronaldinho",
+ "seed": 1512,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "size": 185,
+   "lines": [
+    {
+     "t": "NEYMAR",
+     "color": "green"
+    },
+    {
+     "t": "VS",
+     "color": "white"
+    },
+    {
+     "t": "RONALDINHO",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Les buts ou les trophées ?"
+   ]
+  },
+  {
+   "type": "duel",
+   "dur": 5.0,
+   "rows": [
+    {
+     "label": "SÉLECTIONS AVEC LE BRÉSIL",
+     "l": 130,
+     "r": 97
+    },
+    {
+     "label": "BUTS AVEC LE BRÉSIL",
+     "l": 80,
+     "r": 33
+    },
+    {
+     "label": "LIGUES DES CHAMPIONS",
+     "l": 1,
+     "r": 1
+    }
+   ],
+   "source": "RSSSF (au 07/10/2026), FC Barcelone, consultés le 15/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "size": 105,
+   "lines": [
+    {
+     "t": "NEYMAR :",
+     "color": "green"
+    },
+    {
+     "t": "80 BUTS,",
+     "color": "white"
+    },
+    {
+     "t": "RECORD DU BRÉSIL",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "Mais 0 Coupe du monde",
+    "et 3e du Ballon d'Or 2015"
+   ],
+   "source": "RSSSF, FC Barcelone, consultés le 15/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "size": 105,
+   "lines": [
+    {
+     "t": "RONALDINHO :",
+     "color": "gold"
+    },
+    {
+     "t": "CHAMPION DU MONDE",
+     "color": "white"
+    },
+    {
+     "t": "ET BALLON D'OR",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "Mondial 2002, Ballon d'Or 2005",
+    "mais 47 buts de moins en sélection"
+   ],
+   "source": "FC Barcelone, RSSSF, consultés le 15/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 4.0,
+   "size": 115,
+   "lines": [
+    {
+     "t": "LE PLUS GRAND",
+     "color": "white"
+    },
+    {
+     "t": "DES DEUX ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "NEYMAR",
+     "color": "green"
+    },
+    {
+     "label": "RONALDINHO",
+     "color": "gold"
+    }
+   ],
+   "cta": "Un seul nom en commentaire"
+  }
+ ]
+}
