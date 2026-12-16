@@ -1,0 +1,26 @@
+{
+  "accent": {"split": ["blue", "gold"]},
+  "left_name": "PSG",
+  "right_name": "SUNDOWNS",
+  "seed": 1612,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°12", "size": 170,
+     "lines": [{"t": "PSG", "color": "white"}, {"t": "SUNDOWNS", "color": "gold"}],
+     "sub": ["La finale, aujourd'hui à 17h", "Coupe intercontinentale, au Qatar"]},
+    {"type": "counters", "dur": 3.5, "top": "LE PSG, TENANT DU TITRE", "items": [{"value": 17, "from": 0, "label": "MATCHS SANS DÉFAITE", "size": 300, "color": "blue"}],
+     "badge": "15 victoires, 2 nuls",
+     "source": "Opta Analyst (15/12/2026), toutes compétitions, consulté le 16/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "SUNDOWNS", "color": "gold"}, {"t": "A SORTI", "color": "white"}, {"t": "PALMEIRAS", "color": "green"}],
+     "box": ["0-0, puis 5-4 aux tirs au but", "Williams : 2 tirs au but arrêtés"],
+     "source": "Opta Analyst et ESPN (15/12/2026), consultés le 16/12/2026"},
+    {"type": "cards", "dur": 4.0, "title": "L'AFRIQUE EN FINALE", "subtitle": "Mondial des clubs et Intercontinentale",
+     "items": [["MAZEMBE 2010", "Battu 3-0 par l'Inter"],
+               ["RAJA 2013", "Battu 2-0 par le Bayern"],
+               ["SUNDOWNS 2026", "La première victoire ?"]],
+     "source": "ESPN (15/12/2026) et Ouest-France, consultés le 16/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "QUI GAGNE", "color": "white"}, {"t": "EN 90 MINUTES ?", "color": "gold"}], "size": 130,
+     "options": [{"label": "PSG", "color": "blue"}, {"label": "NUL", "color": "grey"}, {"label": "SUNDOWNS", "color": "gold"}],
+     "cta": "Abonne-toi pour le prochain prono"}
+  ]
+}
