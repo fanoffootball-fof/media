@@ -1,0 +1,122 @@
+{
+ "accent": "purple",
+ "seed": 1718,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "QUIZ FOOT",
+   "lines": [
+    {
+     "t": "DEVINE",
+     "color": "white"
+    },
+    {
+     "t": "LE JOUEUR",
+     "color": "gold"
+    }
+   ],
+   "size": 200,
+   "sub": [
+    "2 titres de suite avec 2 clubs",
+    "Tu trouves avant le 3e indice ?"
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 0,
+   "clues": [
+    [
+     "Né à Paris",
+     "passé par Boulogne et Caen"
+    ],
+    [
+     "Champion d'Angleterre",
+     "2 ans de suite, avec 2 clubs"
+    ],
+    [
+     "Champion du monde 2018",
+     "et joueur de la finale de LdC 2021"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 1,
+   "clues": [
+    [
+     "Né à Paris",
+     "passé par Boulogne et Caen"
+    ],
+    [
+     "Champion d'Angleterre",
+     "2 ans de suite, avec 2 clubs"
+    ],
+    [
+     "Champion du monde 2018",
+     "et joueur de la finale de LdC 2021"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 2,
+   "clues": [
+    [
+     "Né à Paris",
+     "passé par Boulogne et Caen"
+    ],
+    [
+     "Champion d'Angleterre",
+     "2 ans de suite, avec 2 clubs"
+    ],
+    [
+     "Champion du monde 2018",
+     "et joueur de la finale de LdC 2021"
+    ]
+   ]
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "pre": "C'EST…",
+   "lines": [
+    "N'GOLO",
+    "KANTÉ"
+   ],
+   "sub": "Leicester 2016, puis Chelsea 2017",
+   "pill": "5e du Ballon d'Or 2021",
+   "source": "UEFA.com, Premier League, Sports Illustrated, consultés le 17/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "MEILLEUR MILIEU",
+     "color": "white"
+    },
+    {
+     "t": "DÉFENSIF FRANÇAIS ?",
+     "color": "gold"
+    }
+   ],
+   "size": 100,
+   "options": [
+    {
+     "label": "KANTÉ",
+     "color": "blue"
+    },
+    {
+     "label": "VIEIRA",
+     "color": "red"
+    }
+   ],
+   "cta": "Abonne-toi : le quiz chaque lundi et jeudi"
+  }
+ ]
+}

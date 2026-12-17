@@ -1,0 +1,20 @@
+{
+  "accent": "blue",
+  "seed": 1712,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 1.8, "kicker": "RECORD BATTU", "lines": [{"t": "MBAPPÉ", "color": "white"}, {"t": "BAT MESSI", "color": "gold"}],
+     "size": 200, "sub": ["Pour un seul but"]},
+    {"type": "duel", "dur": 4.5, "left": "MBAPPÉ", "right": "MESSI",
+     "rows": [{"label": "BUTS AVANT 28 ANS", "l": 459, "r": 458}, {"label": "DONT LIGUE DES CHAMPIONS", "l": 78, "r": 77}],
+     "source": "Stats Foot et RMC Sport, via La Nouvelle Tribune et Befoot (14/12/2026)"},
+    {"type": "cards", "dur": 4.5, "title": "459 BUTS", "subtitle": "Clubs et sélection",
+     "items": [["PSG", "256 buts"], ["REAL MADRID", "109 buts"], ["ÉQUIPE DE FRANCE", "67 buts"], ["MONACO", "27 buts"]]},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "PERSONNE", "color": "gold"}, {"t": "N'A FAIT MIEUX", "color": "white"}, {"t": "AU XXIe SIÈCLE", "color": "blue"}],
+     "box": ["But n°459 contre Osasuna (5-0)", "Il fête ses 28 ans dimanche"], "size": 100,
+     "source": "Stats Foot, via Get Football News Spain (13/12/2026)"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "IL FINIRA", "color": "white"}, {"t": "DEVANT MESSI ?", "color": "gold"}], "size": 125,
+     "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+     "cta": "Envoie-la à un fan de Messi"}
+  ]
+}
