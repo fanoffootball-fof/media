@@ -1,0 +1,124 @@
+{
+ "accent": {
+  "split": [
+   "cyan",
+   "orange"
+  ]
+ },
+ "left_name": "Haaland",
+ "right_name": "Malen",
+ "seed": 4461,
+ "music": "samba",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "lines": [
+    {
+     "t": "HAALAND",
+     "color": "cyan"
+    },
+    {
+     "t": "VS",
+     "color": "gold"
+    },
+    {
+     "t": "MALEN",
+     "color": "orange"
+    }
+   ],
+   "size": 200,
+   "sub": [
+    "Qui marque le plus vite ?"
+   ]
+  },
+  {
+   "type": "duel",
+   "dur": 4.5,
+   "rows": [
+    {
+     "label": "MATCHS",
+     "l": 15,
+     "r": 14
+    },
+    {
+     "label": "BUTS",
+     "l": 13,
+     "r": 14
+    }
+   ],
+   "source": "Championnat 2026-27 · VAVEL (Haaland, 17/12) et Opta/The Analyst (Malen), consultés le 18/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "MALEN :",
+     "color": "orange"
+    },
+    {
+     "t": "14 BUTS",
+     "color": "gold"
+    },
+    {
+     "t": "EN 14 MATCHS",
+     "color": "white"
+    }
+   ],
+   "box": [
+    "Meilleur buteur de Serie A (Roma)",
+    "1 but toutes les 66 minutes"
+   ],
+   "source": "Opta/The Analyst (922 min), FotMob, Flashscore, consultés le 18/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "HAALAND :",
+     "color": "cyan"
+    },
+    {
+     "t": "N°1 EN",
+     "color": "white"
+    },
+    {
+     "t": "PREMIER LEAGUE",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "13 buts, 4 de plus que Nicolas Jackson (9)"
+   ],
+   "source": "VAVEL, classement des buteurs de Premier League, consulté le 18/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "LE MEILLEUR 9",
+     "color": "white"
+    },
+    {
+     "t": "DE LA SAISON ?",
+     "color": "gold"
+    }
+   ],
+   "size": 110,
+   "options": [
+    {
+     "label": "HAALAND",
+     "color": "cyan"
+    },
+    {
+     "label": "MALEN",
+     "color": "orange"
+    }
+   ],
+   "cta": "Réponds en 1 mot : Haaland ou Malen ?"
+  }
+ ]
+}

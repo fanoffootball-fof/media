@@ -1,0 +1,71 @@
+{
+ "accent": "purple",
+ "seed": 4467,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "TOP 3",
+   "lines": [
+    {"t": "SHEARER", "color": "white"},
+    {"t": "KANE", "color": "gold"},
+    {"t": "ROONEY", "color": "white"}
+   ],
+   "size": 180,
+   "sub": ["Les rois du but en Premier League"]
+  },
+  {
+   "type": "cards",
+   "dur": 5.5,
+   "title": "MEILLEURS BUTEURS",
+   "subtitle": "de l'histoire de la Premier League",
+   "numbered": true,
+   "items": [
+    ["ALAN SHEARER", "260 buts · Blackburn, Newcastle"],
+    ["HARRY KANE", "213 buts · Tottenham"],
+    ["WAYNE ROONEY", "208 buts · Everton, Man United"]
+   ],
+   "source": "ESPN (25/10/2026) et Opta/The Analyst, consultés le 18/12/2026"
+  },
+  {
+   "type": "counters",
+   "dur": 3.5,
+   "top": "SHEARER, LE RECORD",
+   "items": [
+    {"value": 260, "from": 0, "label": "BUTS EN 441 MATCHS", "size": 240, "color": "gold"}
+   ],
+   "chips": [
+    {"label": "112 buts", "sub": "avec Blackburn", "color": "blue"},
+    {"label": "148 buts", "sub": "avec Newcastle", "color": "white"}
+   ],
+   "source": "Premierleague.com, ESPN, Opta/The Analyst, consultés le 18/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "KANE PARTI", "color": "white"},
+    {"t": "AU BAYERN EN 2023", "color": "gold"},
+    {"t": "À 47 BUTS DU RECORD", "color": "white"}
+   ],
+   "box": ["Salah 4e (193), Cole 5e (187)"],
+   "source": "Opta/The Analyst et ESPN, consultés le 18/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE ROI DE LA", "color": "white"},
+    {"t": "PREMIER LEAGUE ?", "color": "gold"}
+   ],
+   "size": 110,
+   "options": [
+    {"label": "SHEARER", "color": "blue"},
+    {"label": "KANE", "color": "red"},
+    {"label": "ROONEY", "color": "green"}
+   ],
+   "cta": "Envoie-la à ton pote fan de Premier League"
+  }
+ ]
+}
