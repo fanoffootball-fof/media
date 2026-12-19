@@ -1,0 +1,367 @@
+{
+ "accent": "purple",
+ "seed": 2018,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "BUT REFAIT N°6",
+   "size": 190,
+   "lines": [
+    {
+     "t": "CRISTIANO",
+     "color": "white"
+    },
+    {
+     "t": "RONALDO",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Le retourné de Turin",
+    "Juventus 0-3 Real Madrid · 2018"
+   ]
+  },
+  {
+   "type": "pitch",
+   "dur": 5.0,
+   "kicker": "BUT REFAIT N°6",
+   "title": "RONALDO · 2018",
+   "view_from": 70,
+   "players": [
+    {
+     "team": "def",
+     "path": [
+      [
+       62,
+       92,
+       0
+      ],
+      [
+       61,
+       93,
+       1.6
+      ],
+      [
+       60,
+       93.5,
+       3.0
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "path": [
+      [
+       36,
+       90,
+       0
+      ],
+      [
+       37,
+       91,
+       1.6
+      ],
+      [
+       38,
+       92,
+       3.0
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "path": [
+      [
+       72,
+       91,
+       0
+      ],
+      [
+       74,
+       89,
+       1.6
+      ],
+      [
+       76,
+       87,
+       2.2
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "path": [
+      [
+       58,
+       80,
+       0
+      ],
+      [
+       58,
+       82,
+       1.6
+      ],
+      [
+       57,
+       83,
+       3.0
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "path": [
+      [
+       53,
+       94,
+       0
+      ],
+      [
+       52,
+       93,
+       1.6
+      ],
+      [
+       51,
+       92.5,
+       3.0
+      ]
+     ]
+    },
+    {
+     "team": "gk",
+     "label": "Buffon",
+     "path": [
+      [
+       51,
+       98.4,
+       0
+      ],
+      [
+       55,
+       98.4,
+       0.8
+      ],
+      [
+       53,
+       98.6,
+       2.4
+      ],
+      [
+       52,
+       99,
+       3.4
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "label": "Vázquez",
+     "path": [
+      [
+       66,
+       86,
+       0
+      ],
+      [
+       67,
+       87,
+       0.6
+      ],
+      [
+       66,
+       88,
+       2.0
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "label": "Carvajal",
+     "path": [
+      [
+       84,
+       76,
+       0
+      ],
+      [
+       81,
+       82,
+       1.3
+      ],
+      [
+       80,
+       84,
+       1.7
+      ],
+      [
+       80,
+       84.5,
+       2.4
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "path": [
+      [
+       34,
+       80,
+       0
+      ],
+      [
+       35,
+       82,
+       1.6
+      ],
+      [
+       36,
+       84,
+       3.0
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "label": "Ronaldo",
+     "star": true,
+     "path": [
+      [
+       46,
+       83,
+       0
+      ],
+      [
+       46,
+       87,
+       1.8
+      ],
+      [
+       47,
+       89,
+       2.7
+      ],
+      [
+       47,
+       89.5,
+       3.4
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     66.5,
+     86.5,
+     0
+    ],
+    [
+     66.8,
+     86.8,
+     0.4
+    ],
+    [
+     55,
+     98,
+     0.8
+    ],
+    [
+     80,
+     84,
+     1.7
+    ],
+    [
+     80.2,
+     84.3,
+     1.95
+    ],
+    [
+     47.2,
+     89.3,
+     2.95,
+     "air"
+    ],
+    [
+     54,
+     101.2,
+     3.35
+    ]
+   ],
+   "goal_t": 3.35,
+   "captions": [
+    [
+     0,
+     "Vázquez frappe, Buffon repousse"
+    ],
+    [
+     1.7,
+     "Carvajal remet un centre en cloche"
+    ],
+    [
+     2.9,
+     "Retourné du droit de Ronaldo !"
+    ]
+   ],
+   "source": "Reconstitution schématique · d'après UEFA.com et FIFA"
+  },
+  {
+   "type": "pitch",
+   "dur": 5.0,
+   "kicker": "AU RALENTI",
+   "title": "RONALDO · 2018",
+   "keep_header": true,
+   "view_from": 70,
+   "speed": 0.6,
+   "t0": 1.6,
+   "replay": true,
+   "source": "Reconstitution schématique · d'après UEFA.com et FIFA"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "3 AVRIL 2018",
+     "color": "white"
+    },
+    {
+     "t": "TURIN · 64e",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "Les supporters de la Juve l'applaudissent",
+    "1er à marquer 10 matchs de LdC de suite"
+   ],
+   "source": "UEFA.com, FIFA et theScore, consultés le 19/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 4.0,
+   "lines": [
+    {
+     "t": "TOI, FAN DE LA JUVE,",
+     "color": "white"
+    },
+    {
+     "t": "TU APPLAUDIS ?",
+     "color": "gold"
+    }
+   ],
+   "size": 110,
+   "options": [
+    {
+     "label": "OUI",
+     "color": "green"
+    },
+    {
+     "label": "JAMAIS",
+     "color": "red"
+    }
+   ],
+   "cta": "Envoie-la à un fan de la Juve"
+  }
+ ]
+}

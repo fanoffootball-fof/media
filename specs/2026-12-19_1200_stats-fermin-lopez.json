@@ -1,0 +1,25 @@
+{
+  "accent": {"split": ["blue", "#A50044"]},
+  "seed": 1912,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "STATS AVANT LE WEEK-END", "size": 210,
+     "lines": [{"t": "FERMÍN", "color": "white"}, {"t": "LÓPEZ", "color": "gold"}],
+     "sub": ["Le milieu qui marque comme un 9", "Barça – Real Sociedad ce soir"]},
+    {"type": "counters", "dur": 4.0, "top": "LIGA 2026-27",
+     "items": [{"value": 10, "from": 0, "label": "BUTS", "size": 240, "color": "gold"},
+               {"value": 6, "from": 0, "label": "PASSES D.", "size": 240, "color": "white"}],
+     "chips": [{"label": "14 matchs", "sub": "en Liga", "color": "blue"}],
+     "source": "LaLiga.com, consulté le 19/12/2026"},
+    {"type": "statement", "dur": 3.0, "lines": [{"t": "DOUBLÉ", "color": "white"}, {"t": "À MÁLAGA", "color": "gold"}],
+     "box": ["Málaga 0-6 Barça, le 12/12", "Son dernier match de Liga"],
+     "source": "FotMob, consulté le 19/12/2026"},
+    {"type": "progress", "dur": 4.0, "top": "TOUTES COMPÉTITIONS", "value": 12, "from": 0, "target": 13,
+     "label": "BUTS CETTE SAISON", "big": "À 1 BUT DE SON RECORD", "sub": "13 buts en 2025-26",
+     "left_label": "0", "right_label": "13",
+     "source": "Opta (The Analyst) et FC Barcelone, consultés le 19/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "IL ÉGALE SON", "color": "white"}, {"t": "RECORD CE SOIR ?", "color": "gold"}], "size": 120,
+     "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+     "cta": "Réponds OUI ou NON en commentaire"}
+  ]
+}
