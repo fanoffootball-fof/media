@@ -1,0 +1,24 @@
+{
+  "accent": {"split": ["red", "gold"]},
+  "left_name": "ARSENAL",
+  "right_name": "MAN UNITED",
+  "seed": 2012,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "PRONOSTIC N°13", "size": 170,
+     "lines": [{"t": "ARSENAL", "color": "red"}, {"t": "MAN UNITED", "color": "gold"}],
+     "sub": ["Aujourd'hui à 17h30", "Premier League, à l'Emirates"]},
+    {"type": "duel", "dur": 4.0,
+     "rows": [{"label": "POINTS", "l": 34, "r": 11}, {"label": "VICTOIRES", "l": 10, "r": 2}, {"label": "BUTS MARQUÉS", "l": 25, "r": 19}],
+     "source": "Classement Football Web Pages au 19/12/2026 (15 matchs), consulté le 20/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "LE 1ER", "color": "red"}, {"t": "CONTRE", "color": "white"}, {"t": "LE 19E", "color": "gold"}],
+     "box": ["Arsenal invaincu à domicile en PL", "United : aucune victoire à l'extérieur"],
+     "source": "Opta Analyst (18/12/2026), consulté le 20/12/2026"},
+    {"type": "statement", "dur": 3.5, "lines": [{"t": "MAIS LA DERNIÈRE", "color": "white"}, {"t": "FOIS ICI…", "color": "white"}, {"t": "ARSENAL 2-3 UNITED", "color": "gold"}],
+     "box": ["25 janvier 2026, à l'Emirates", "Pochettino peut-il le refaire ?"], "size": 84,
+     "source": "Sports Mole et Opta Analyst, consultés le 20/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "QUI GAGNE", "color": "white"}, {"t": "CE SOIR ?", "color": "gold"}], "size": 130,
+     "options": [{"label": "ARSENAL", "color": "red"}, {"label": "NUL", "color": "grey"}, {"label": "UNITED", "color": "gold"}],
+     "cta": "Abonne-toi : un prono à chaque gros match"}
+  ]
+}
