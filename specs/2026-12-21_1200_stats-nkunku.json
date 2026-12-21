@@ -1,0 +1,22 @@
+{
+ "accent": "red",
+ "seed": 2112,
+ "music": "electro",
+ "scenes": [
+  {"type": "title", "dur": 2.0, "kicker": "STATS DU LUNDI", "size": 200,
+   "lines": [{"t": "NKUNKU", "color": "white"}, {"t": "RENAÎT", "color": "gold"}],
+   "sub": ["Doublé contre Dortmund samedi", "Saison 2026-27"], "pill": "RB LEIPZIG"},
+  {"type": "statement", "dur": 3.5, "size": 130, "lines": [{"t": "DOUBLÉ", "color": "gold"}, {"t": "CONTRE DORTMUND", "color": "white"}],
+   "box": ["Leipzig 2-0 Dortmund, le 19/12", "Buts à la 10e et à la 81e minute"],
+   "source": "Bundesliga.com, consulté le 21/12/2026"},
+  {"type": "counters", "dur": 4.0, "top": "BUNDESLIGA 2026-27",
+   "items": [{"value": 8, "from": 0, "label": "BUTS", "size": 260, "color": "gold"}, {"value": 3, "from": 0, "label": "PASSES D.", "size": 260, "color": "white"}],
+   "badge": "En 12 matchs", "source": "Goal et SempreMilan, au 20/12/2026"},
+  {"type": "counters", "dur": 3.5, "top": "PRÊTÉ PAR L'AC MILAN",
+   "items": [{"value": 28, "from": 0, "label": "MILLIONS D'EUROS", "size": 300, "color": "gold"}],
+   "badge": "L'option d'achat de Leipzig", "source": "Goal, 19/12/2026"},
+  {"type": "poll", "dur": 4.0, "size": 120, "lines": [{"t": "NKUNKU VAUT", "color": "white"}, {"t": "28 MILLIONS ?", "color": "gold"}],
+   "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+   "cta": "Envoie-la à ton pote qui l'avait oublié"}
+ ]
+}

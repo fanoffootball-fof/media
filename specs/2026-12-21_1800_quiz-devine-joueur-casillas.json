@@ -1,0 +1,126 @@
+{
+ "accent": "green",
+ "seed": 1981,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "QUIZ FOOT",
+   "size": 200,
+   "lines": [
+    {
+     "t": "DEVINE",
+     "color": "white"
+    },
+    {
+     "t": "LE JOUEUR",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Roi d'Europe à 19 ans",
+    "1, 2 ou 3 indices : il t'en faut combien ?"
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 0,
+   "clues": [
+    [
+     "Né en 1981 en Espagne",
+     "1er match de Liga à 18 ans"
+    ],
+    [
+     "Vainqueur de la LdC",
+     "4 jours après ses 19 ans"
+    ],
+    [
+     "Capitaine de l'Espagne :",
+     "2 Euros et 1 Coupe du monde"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 1,
+   "clues": [
+    [
+     "Né en 1981 en Espagne",
+     "1er match de Liga à 18 ans"
+    ],
+    [
+     "Vainqueur de la LdC",
+     "4 jours après ses 19 ans"
+    ],
+    [
+     "Capitaine de l'Espagne :",
+     "2 Euros et 1 Coupe du monde"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 2,
+   "clues": [
+    [
+     "Né en 1981 en Espagne",
+     "1er match de Liga à 18 ans"
+    ],
+    [
+     "Vainqueur de la LdC",
+     "4 jours après ses 19 ans"
+    ],
+    [
+     "Capitaine de l'Espagne :",
+     "2 Euros et 1 Coupe du monde"
+    ]
+   ]
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "pre": "C'EST…",
+   "lines": [
+    "IKER",
+    "CASILLAS"
+   ],
+   "sub": "Real Madrid, puis Porto",
+   "pill": "4e du Ballon d'Or 2008",
+   "source": "UEFA.com et Wikipédia, consultés le 21/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "size": 110,
+   "lines": [
+    {
+     "t": "LE PLUS GRAND",
+     "color": "white"
+    },
+    {
+     "t": "GARDIEN ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "CASILLAS",
+     "color": "red"
+    },
+    {
+     "label": "NEUER",
+     "color": "blue"
+    },
+    {
+     "label": "BUFFON",
+     "color": "green"
+    }
+   ],
+   "cta": "Abonne-toi : un quiz chaque lundi et jeudi"
+  }
+ ]
+}
