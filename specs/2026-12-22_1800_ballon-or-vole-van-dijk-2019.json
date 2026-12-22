@@ -1,0 +1,19 @@
+{
+  "accent": "purple",
+  "seed": 2218,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "BALLON D'OR VOLÉ ?", "lines": [{"t": "VAN DIJK", "color": "white"}, {"t": "2019", "color": "gold"}],
+     "size": 220, "sub": ["Battu pour 7 points"]},
+    {"type": "cards", "dur": 4.5, "title": "BALLON D'OR 2019", "subtitle": "points obtenus", "numbered": true,
+     "items": [["LIONEL MESSI", "686 points"], ["VIRGIL VAN DIJK", "679 points"], ["CRISTIANO RONALDO", "476 points"]],
+     "source": "Maxifoot (03/12/2019), consulté le 22/12/2026"},
+    {"type": "statement", "dur": 4.0, "lines": [{"t": "SEULEMENT", "color": "white"}, {"t": "7 POINTS", "color": "gold"}, {"t": "D'ÉCART", "color": "white"}],
+     "box": ["176 journalistes votants,", "un top 5 chacun"], "source": "Maxifoot (03/12/2019), consulté le 22/12/2026"},
+    {"type": "statement", "dur": 4.0, "lines": [{"t": "VAN DIJK", "color": "white"}, {"t": "1ER EN EUROPE", "color": "purple"}, {"t": "ET EN ASIE", "color": "white"}],
+     "box": ["Messi l'emporte grâce", "aux votes des autres continents"], "source": "Maxifoot (03/12/2019), consulté le 22/12/2026"},
+    {"type": "poll", "dur": 3.5, "lines": [{"t": "VAN DIJK", "color": "white"}, {"t": "S'EST FAIT VOLER ?", "color": "gold"}], "size": 120,
+     "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+     "cta": "Envoie-la à un fan de Liverpool"}
+  ]
+}

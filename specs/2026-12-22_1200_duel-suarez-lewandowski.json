@@ -1,0 +1,31 @@
+{
+ "accent": {"split": ["cyan", "red"]},
+ "left_name": "Suárez",
+ "right_name": "Lewandowski",
+ "seed": 2212,
+ "music": "samba",
+ "scenes": [
+  {"type": "title", "dur": 2.0, "size": 170,
+   "lines": [{"t": "SUÁREZ", "color": "cyan"}, {"t": "VS", "color": "white"}, {"t": "LEWANDOWSKI", "color": "red"}],
+   "sub": ["Le meilleur 9 des années 2010 ?"]},
+  {"type": "duel", "dur": 5.0,
+   "rows": [
+    {"label": "MATCHS (BARÇA / BAYERN)", "l": 283, "r": 375},
+    {"label": "BUTS (BARÇA / BAYERN)", "l": 198, "r": 344},
+    {"label": "SOULIERS D'OR EUROPÉENS", "l": 2, "r": 2}
+   ],
+   "source": "Stadium Astro (24/09/2020), Bundesliga.com (01/08/2023), ESPN, consultés le 22/12/2026"},
+  {"type": "statement", "dur": 3.5, "size": 105,
+   "lines": [{"t": "SUÁREZ :", "color": "cyan"}, {"t": "40 BUTS", "color": "white"}, {"t": "EN UNE LIGA", "color": "gold"}],
+   "box": ["Soulier d'or 2016 avec le Barça", "4 Liga et 1 Ligue des champions"],
+   "source": "Stadium Astro (24/09/2020), FC Barcelone (08/07/2020), consultés le 22/12/2026"},
+  {"type": "statement", "dur": 3.5, "size": 105,
+   "lines": [{"t": "LEWANDOWSKI :", "color": "red"}, {"t": "41 BUTS", "color": "white"}, {"t": "EN UNE BUNDESLIGA", "color": "gold"}],
+   "box": ["Record en 2020-21 avec le Bayern", "et 2e du Ballon d'Or 2021"],
+   "source": "Bundesliga.com (01/08/2023), Sports Illustrated et Goal (29/11/2021), consultés le 22/12/2026"},
+  {"type": "poll", "dur": 4.0, "size": 115,
+   "lines": [{"t": "TU PRENDS", "color": "white"}, {"t": "LEQUEL ?", "color": "gold"}],
+   "options": [{"label": "SUÁREZ", "color": "cyan"}, {"label": "LEWANDOWSKI", "color": "red"}],
+   "cta": "Écris ton 9 en commentaire"}
+ ]
+}
