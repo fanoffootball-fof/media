@@ -1,0 +1,23 @@
+{
+ "accent": "blue",
+ "seed": 2312,
+ "music": "electro",
+ "scenes": [
+  {"type": "title", "dur": 1.8, "kicker": "ACTU DE LA SEMAINE", "size": 200,
+   "lines": [{"t": "LE BARÇA", "color": "white"}, {"t": "DE FLICK", "color": "gold"}],
+   "sub": ["a battu le Real d'Ancelotti", "Record espagnol sur une année"], "pill": "FC BARCELONE"},
+  {"type": "counters", "dur": 4.0, "top": "LE BARÇA EN 2026",
+   "items": [{"value": 48, "from": 0, "label": "VICTOIRES", "size": 260, "color": "gold"}, {"value": 57, "from": 0, "label": "MATCHS", "size": 260, "color": "white"}],
+   "badge": "Dernier match de l'année : 3-0 contre la Real Sociedad", "source": "Goal, d'après Fran Martínez, consulté le 23/12/2026"},
+  {"type": "statement", "dur": 3.5, "size": 130, "lines": [{"t": "84,2 %", "color": "gold"}, {"t": "DE VICTOIRES", "color": "white"}],
+   "box": ["Ancien record : Real Madrid 2014, 81 %", "51 victoires en 63 matchs avec Ancelotti"],
+   "source": "Goal, consulté le 23/12/2026"},
+  {"type": "counters", "dur": 3.5, "top": "SÉRIE EN COURS",
+   "items": [{"value": 12, "from": 0, "label": "VICTOIRES DE SUITE", "size": 300, "color": "gold"}],
+   "chips": [{"label": "Guardiola", "sub": "11 max", "color": "white"}, {"label": "Luis Enrique", "sub": "11 max", "color": "white"}],
+   "badge": "Meilleure série de l'ère Flick", "source": "FC Barcelone et Goal, consultés le 23/12/2026"},
+  {"type": "poll", "dur": 4.0, "size": 120, "lines": [{"t": "LE MEILLEUR", "color": "white"}, {"t": "BARÇA ?", "color": "gold"}],
+   "options": [{"label": "FLICK", "color": "blue"}, {"label": "GUARDIOLA", "color": "red"}],
+   "cta": "Un seul nom en commentaire"}
+ ]
+}
