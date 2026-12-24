@@ -1,0 +1,126 @@
+{
+ "accent": "purple",
+ "seed": 909,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "QUIZ FOOT",
+   "size": 200,
+   "lines": [
+    {
+     "t": "DEVINE",
+     "color": "white"
+    },
+    {
+     "t": "LE JOUEUR",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "6 fois roi d'Europe",
+    "1, 2 ou 3 indices : il t'en faut combien ?"
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 0,
+   "clues": [
+    [
+     "Né en 1985 en Croatie",
+     "Révélé au Dinamo Zagreb"
+    ],
+    [
+     "Tottenham de 2008 à 2012",
+     "puis 6 Ligues des champions"
+    ],
+    [
+     "Élu meilleur joueur",
+     "du Mondial 2018, finaliste"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 1,
+   "clues": [
+    [
+     "Né en 1985 en Croatie",
+     "Révélé au Dinamo Zagreb"
+    ],
+    [
+     "Tottenham de 2008 à 2012",
+     "puis 6 Ligues des champions"
+    ],
+    [
+     "Élu meilleur joueur",
+     "du Mondial 2018, finaliste"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 2,
+   "clues": [
+    [
+     "Né en 1985 en Croatie",
+     "Révélé au Dinamo Zagreb"
+    ],
+    [
+     "Tottenham de 2008 à 2012",
+     "puis 6 Ligues des champions"
+    ],
+    [
+     "Élu meilleur joueur",
+     "du Mondial 2018, finaliste"
+    ]
+   ]
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "pre": "C'EST…",
+   "lines": [
+    "LUKA",
+    "MODRIĆ"
+   ],
+   "sub": "Real Madrid 2012-2025, puis l'AC Milan",
+   "pill": "Ballon d'Or 2018",
+   "source": "UEFA.com, realmadrid.com et Wikipédia, consultés le 24/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "size": 110,
+   "lines": [
+    {
+     "t": "LE MEILLEUR MILIEU",
+     "color": "white"
+    },
+    {
+     "t": "DES ANNÉES 2010 ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "MODRIĆ",
+     "color": "purple"
+    },
+    {
+     "label": "XAVI",
+     "color": "red"
+    },
+    {
+     "label": "INIESTA",
+     "color": "blue"
+    }
+   ],
+   "cta": "Envoie-la à un fan du Real"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "accent": "red",
+  "seed": 2412,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 1.8, "kicker": "MEILLEUR BUTEUR 2026", "size": 210,
+     "lines": [{"t": "KANE", "color": "white"}, {"t": "56 BUTS", "color": "gold"}],
+     "sub": ["En une seule année"]},
+    {"type": "cards", "dur": 5.0, "title": "TOP BUTEURS 2026", "subtitle": "Clubs et sélections", "numbered": true,
+     "items": [["KANE", "56 buts"], ["MBAPPÉ", "50 buts"], ["HAALAND", "45 buts"]],
+     "source": "Planet Football, 5 grands championnats, au 22/12/2026"},
+    {"type": "counters", "dur": 4.0, "top": "AVEC LE BAYERN EN 2026",
+     "items": [{"value": 41, "from": 0, "label": "BUTS", "color": "gold"}, {"value": 40, "from": 0, "label": "MATCHS", "color": "white"}],
+     "source": "Planet Football, toutes compétitions, au 22/12/2026"},
+    {"type": "statement", "dur": 3.5, "size": 100,
+     "lines": [{"t": "6 BUTS", "color": "gold"}, {"t": "D'AVANCE", "color": "white"}, {"t": "SUR MBAPPÉ", "color": "red"}],
+     "box": ["Raphinha 4e avec 44 buts", "Yamal 5e avec 35 buts"],
+     "source": "Planet Football, au 22/12/2026"},
+    {"type": "poll", "dur": 4.0, "size": 125,
+     "lines": [{"t": "LE ROI", "color": "white"}, {"t": "DE 2026 ?", "color": "gold"}],
+     "options": [{"label": "KANE", "color": "red"}, {"label": "MBAPPÉ", "color": "blue"}, {"label": "HAALAND", "color": "cyan"}],
+     "cta": "Ton roi de 2026 en commentaire"}
+  ]
+}
