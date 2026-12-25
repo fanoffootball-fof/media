@@ -1,0 +1,65 @@
+{
+ "accent": {"split": ["red", "cyan"]},
+ "left_name": "Isak",
+ "right_name": "Barnes",
+ "seed": 2512,
+ "music": "electro",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "lines": [
+    {"t": "ISAK", "color": "red"},
+    {"t": "VS", "color": "gold"},
+    {"t": "BARNES", "color": "cyan"}
+   ],
+   "size": 200,
+   "sub": ["Newcastle a-t-il eu raison ?"]
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "SEPT. 2025 :", "color": "white"},
+    {"t": "ISAK QUITTE", "color": "red"},
+    {"t": "NEWCASTLE", "color": "white"}
+   ],
+   "box": ["Liverpool paie un record britannique", "54 buts en 86 matchs de PL à Newcastle"],
+   "source": "Premierleague.com (01/09/2025), consulté le 25/12/2026"
+  },
+  {
+   "type": "duel",
+   "dur": 4.5,
+   "rows": [
+    {"label": "MATCHS", "l": 15, "r": 16},
+    {"label": "BUTS", "l": 7, "r": 8}
+   ],
+   "source": "Premier League 2026-27 · VAVEL et SoccerNews (au 24/12/2026), consultés le 25/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "BARNES :", "color": "cyan"},
+    {"t": "8 BUTS", "color": "gold"},
+    {"t": "1 DE PLUS", "color": "white"}
+   ],
+   "box": ["que la star partie à Liverpool"],
+   "source": "VAVEL, SoccerNews, Premierleague.com, consultés le 25/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "POUR NEWCASTLE,", "color": "white"},
+    {"t": "TU PRENDS QUI ?", "color": "gold"}
+   ],
+   "size": 110,
+   "options": [
+    {"label": "ISAK", "color": "red"},
+    {"label": "BARNES", "color": "cyan"}
+   ],
+   "cta": "Isak ou Barnes ? Un seul nom en commentaire"
+  }
+ ]
+}

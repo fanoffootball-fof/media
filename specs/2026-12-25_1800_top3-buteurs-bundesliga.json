@@ -1,0 +1,71 @@
+{
+ "accent": "orange",
+ "seed": 2518,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "TOP 3",
+   "lines": [
+    {"t": "MÜLLER", "color": "gold"},
+    {"t": "LEWANDOWSKI", "color": "white"},
+    {"t": "FISCHER", "color": "white"}
+   ],
+   "size": 150,
+   "sub": ["Les rois du but en Bundesliga"]
+  },
+  {
+   "type": "cards",
+   "dur": 5.5,
+   "title": "MEILLEURS BUTEURS",
+   "subtitle": "de l'histoire de la Bundesliga",
+   "numbered": true,
+   "items": [
+    ["GERD MÜLLER", "365 buts · Bayern"],
+    ["ROBERT LEWANDOWSKI", "312 buts · Dortmund, Bayern"],
+    ["KLAUS FISCHER", "268 buts · Schalke et 3 autres clubs"]
+   ],
+   "source": "Bundesliga.com, beIN Sports et Wikipédia EN, consultés le 25/12/2026"
+  },
+  {
+   "type": "counters",
+   "dur": 3.5,
+   "top": "MÜLLER, LE RECORD",
+   "items": [
+    {"value": 365, "from": 0, "label": "BUTS EN 427 MATCHS", "size": 240, "color": "gold"}
+   ],
+   "chips": [
+    {"label": "Tous au Bayern", "sub": "de 1965 à 1979", "color": "red"},
+    {"label": "40 buts", "sub": "en 1971-72", "color": "white"}
+   ],
+   "source": "Bundesliga.com, beIN Sports, Wikipédia EN, consultés le 25/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "2020-21 :", "color": "white"},
+    {"t": "LEWANDOWSKI", "color": "gold"},
+    {"t": "EN MET 41", "color": "white"}
+   ],
+   "box": ["Le record de Müller (40) tombe après 49 ans", "Heynckes 4e (220), Burgsmüller 5e (213)"],
+   "source": "Bundesliga.com et beIN Sports, consultés le 25/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "UN SEUL BUTEUR", "color": "white"},
+    {"t": "POUR TON ÉQUIPE ?", "color": "gold"}
+   ],
+   "size": 110,
+   "options": [
+    {"label": "MÜLLER", "color": "red"},
+    {"label": "LEWY", "color": "blue"},
+    {"label": "FISCHER", "color": "green"}
+   ],
+   "cta": "Envoie-la à ton pote fan du Bayern"
+  }
+ ]
+}
