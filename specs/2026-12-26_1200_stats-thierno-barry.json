@@ -1,0 +1,118 @@
+{
+ "accent": "blue",
+ "seed": 2612,
+ "music": "samba",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "AVANT LE WEEK-END",
+   "size": 200,
+   "lines": [
+    {
+     "t": "THIERNO",
+     "color": "white"
+    },
+    {
+     "t": "BARRY",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Le Français d'Everton",
+    "Premier League 2026-27"
+   ],
+   "pill": "EVERTON"
+  },
+  {
+   "type": "counters",
+   "dur": 4.0,
+   "top": "PREMIER LEAGUE 2026-27",
+   "items": [
+    {
+     "value": 7,
+     "from": 0,
+     "label": "BUTS",
+     "size": 260,
+     "color": "gold"
+    },
+    {
+     "value": 2,
+     "from": 0,
+     "label": "PASSES D.",
+     "size": 260,
+     "color": "white"
+    }
+   ],
+   "badge": "En 16 matchs, 16 titularisations",
+   "source": "FotMob, consulté le 26/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "size": 120,
+   "lines": [
+    {
+     "t": "DOUBLÉ",
+     "color": "gold"
+    },
+    {
+     "t": "EN COUPE",
+     "color": "white"
+    }
+   ],
+   "box": [
+    "Fleetwood 0-4 Everton, le 17/12",
+    "Coupe de la Ligue anglaise"
+   ],
+   "source": "FotMob, consulté le 26/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "size": 110,
+   "lines": [
+    {
+     "t": "1RE SAISON :",
+     "color": "white"
+    },
+    {
+     "t": "8 BUTS",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "En 41 matchs en 2025-26",
+    "Déjà 7 en Premier League cette saison"
+   ],
+   "source": "Maxifoot (07/11/2026) et FotMob, consultés le 26/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 4.0,
+   "size": 115,
+   "lines": [
+    {
+     "t": "IL MARQUE CONTRE",
+     "color": "white"
+    },
+    {
+     "t": "SUNDERLAND ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "OUI",
+     "color": "green"
+    },
+    {
+     "label": "NON",
+     "color": "red"
+    }
+   ],
+   "cta": "Ton pronostic en commentaire",
+   "source": "Everton – Sunderland, samedi 26/12 à 16h"
+  }
+ ]
+}
