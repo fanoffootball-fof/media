@@ -1,0 +1,25 @@
+{
+  "accent": "cyan",
+  "seed": 2712,
+  "music": "electro",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "BILAN DU WEEK-END", "size": 190,
+     "lines": [{"t": "HAALAND", "color": "gold"}, {"t": "ET DOKU", "color": "white"}],
+     "sub": ["Newcastle 1-2 Man City", "Premier League, samedi 26/12"], "pill": "BOXING DAY"},
+    {"type": "cards", "dur": 4.5, "title": "LE FILM DU MATCH",
+     "items": [["17e HAALAND", "0-1, servi par Gvardiol"], ["41e MURPHY", "1-1, sur une relance ratée"], ["44e DOKU", "1-2, frappe enroulée"]],
+     "source": "goal.mu, Azat TV, Express Gazette (26/12/2026), consultés le 27/12/2026"},
+    {"type": "statement", "dur": 3.5,
+     "lines": [{"t": "DOKU", "color": "gold"}, {"t": "3 MINUTES", "color": "white"}, {"t": "APRÈS LE 1-1", "color": "white"}],
+     "box": ["Le but de la victoire", "juste avant la pause"],
+     "source": "goal.mu, Azat TV, Express Gazette, consultés le 27/12/2026"},
+    {"type": "statement", "dur": 4.0,
+     "lines": [{"t": "CITY 2E", "color": "white"}, {"t": "À 3 POINTS", "color": "gold"}, {"t": "D'ARSENAL", "color": "white"}],
+     "box": ["City 34 pts (17 m.), Arsenal 37 (16 m.)", "Crystal Palace – Arsenal ce soir, 20h"],
+     "source": "Azat TV, Express Gazette, Foot-Direct (programme du 27/12), consultés le 27/12/2026"},
+    {"type": "poll", "dur": 4.5,
+     "lines": [{"t": "ARSENAL GAGNE", "color": "white"}, {"t": "À PALACE ?", "color": "gold"}],
+     "options": [{"label": "OUI", "color": "red"}, {"label": "NON", "color": "cyan"}],
+     "cta": "Ton score exact en commentaire"}
+  ]
+}
