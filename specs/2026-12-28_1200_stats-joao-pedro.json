@@ -1,0 +1,25 @@
+{
+ "accent": "blue",
+ "seed": 2812,
+ "music": "samba",
+ "scenes": [
+  {"type": "title", "dur": 2.0, "kicker": "TRIPLÉ EN 55 MINUTES", "size": 210,
+   "lines": [{"t": "JOÃO", "color": "white"}, {"t": "PEDRO", "color": "gold"}],
+   "sub": ["Coventry 1-3 Chelsea", "Premier League, dimanche 27/12"], "pill": "CHELSEA"},
+  {"type": "cards", "dur": 4.5, "title": "SES 3 BUTS", "subtitle": "À Coventry, le 27/12", "numbered": true,
+   "items": [["7E MINUTE", "Sur un centre de Malo Gusto"], ["56E MINUTE", "Servi par Cole Palmer"], ["62E MINUTE", "Lancé par Morgan Rogers"]],
+   "source": "AFP (The Express Tribune) et Archysport, 28/12/2026"},
+  {"type": "counters", "dur": 4.0, "top": "PREMIER LEAGUE 2026-27",
+   "items": [{"value": 8, "from": 0, "label": "BUTS", "size": 300, "color": "gold"}],
+   "badge": "Pour sa 1re titularisation depuis octobre",
+   "source": "Archysport et AFP, 28/12/2026"},
+  {"type": "statement", "dur": 3.5, "size": 120,
+   "lines": [{"t": "CHELSEA", "color": "white"}, {"t": "8E", "color": "gold"}],
+   "box": ["26 points au classement", "À 4 points du top 4"],
+   "source": "Archysport et classement Wikipédia (EN), 28/12/2026"},
+  {"type": "poll", "dur": 4.0, "size": 115,
+   "lines": [{"t": "CHELSEA DANS LE", "color": "white"}, {"t": "TOP 4 EN MAI ?", "color": "gold"}],
+   "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+   "cta": "Réponds OUI ou NON en commentaire"}
+ ]
+}

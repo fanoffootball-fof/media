@@ -1,0 +1,126 @@
+{
+ "accent": "cyan",
+ "seed": 2818,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "QUIZ FOOT",
+   "size": 200,
+   "lines": [
+    {
+     "t": "DEVINE",
+     "color": "white"
+    },
+    {
+     "t": "LE JOUEUR",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Un maître du milieu de terrain",
+    "1, 2 ou 3 indices : il t'en faut combien ?"
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 0,
+   "clues": [
+    [
+     "Né en 1979 près de Brescia",
+     "Débuts en Serie A à 16 ans"
+    ],
+    [
+     "AC Milan de 2001 à 2011",
+     "2 Ligues des champions"
+    ],
+    [
+     "Champion du monde 2006",
+     "Ballon de bronze du Mondial"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 1,
+   "clues": [
+    [
+     "Né en 1979 près de Brescia",
+     "Débuts en Serie A à 16 ans"
+    ],
+    [
+     "AC Milan de 2001 à 2011",
+     "2 Ligues des champions"
+    ],
+    [
+     "Champion du monde 2006",
+     "Ballon de bronze du Mondial"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 2,
+   "clues": [
+    [
+     "Né en 1979 près de Brescia",
+     "Débuts en Serie A à 16 ans"
+    ],
+    [
+     "AC Milan de 2001 à 2011",
+     "2 Ligues des champions"
+    ],
+    [
+     "Champion du monde 2006",
+     "Ballon de bronze du Mondial"
+    ]
+   ]
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "pre": "C'EST…",
+   "lines": [
+    "ANDREA",
+    "PIRLO"
+   ],
+   "sub": "Milan, puis 4 titres d'affilée avec la Juve",
+   "pill": "116 sélections, 13 buts",
+   "source": "Wikipédia (EN) et FIGC, consultés le 28/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "size": 105,
+   "lines": [
+    {
+     "t": "LE PLUS GRAND ITALIEN",
+     "color": "white"
+    },
+    {
+     "t": "DE SA GÉNÉRATION ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "PIRLO",
+     "color": "cyan"
+    },
+    {
+     "label": "BUFFON",
+     "color": "orange"
+    },
+    {
+     "label": "TOTTI",
+     "color": "blue"
+    }
+   ],
+   "cta": "Envoie-la à un fan de la Juve"
+  }
+ ]
+}
