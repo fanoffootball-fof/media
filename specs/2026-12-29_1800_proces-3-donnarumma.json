@@ -1,0 +1,61 @@
+{
+ "accent": {"split": ["red", "green"]},
+ "seed": 2918,
+ "music": "stade",
+ "scenes": [
+  {"type": "title", "dur": 2.0, "kicker": "LE PROCÈS N°3", "size": 170,
+   "lines": [{"t": "DONNARUMMA", "color": "white"}, {"t": "COUPABLE ?", "color": "red"}],
+   "sub": ["L'Angleterre l'accuse", "Toi, tu juges"]},
+  {"type": "statement", "dur": 2.5, "size": 100,
+   "lines": [{"t": "NEWCASTLE 1-2 CITY", "color": "gold"}, {"t": "RELANCE RATÉE", "color": "white"}],
+   "box": ["Murphy en profite à la 41e", "Ce soir : Everton – City"],
+   "source": "Al Jazeera (27/12), ABC News/AP (26/12/2026), Sport Flash"},
+  {"type": "custom", "dur": 3.0, "source": "Goal.com, 26/12/2026, consulté le 29/12/2026",
+   "elements": [
+    {"kind": "pill", "t": "ACCUSATION 1 – 0 DÉFENSE", "color": "red"},
+    {"kind": "spacer", "h": 25},
+    {"kind": "big", "t": "« OH MON DIEU,", "color": "white", "size": 120, "anim": "zoom"},
+    {"kind": "big", "t": "QU'EST-CE", "color": "white", "size": 120, "anim": "zoom"},
+    {"kind": "big", "t": "QU'IL FAIT ? »", "color": "red", "size": 120, "anim": "zoom"},
+    {"kind": "text", "t": "Gary Neville, consultant Sky Sports", "size": 52, "color": "light"}]},
+  {"type": "custom", "dur": 2.5, "source": "PSG.fr, consulté le 29/12/2026",
+   "elements": [
+    {"kind": "pill", "t": "ACCUSATION 1 – 1 DÉFENSE", "color": "green"},
+    {"kind": "spacer", "h": 25},
+    {"kind": "big", "t": "10 TITRES", "color": "green", "size": 150, "anim": "zoom"},
+    {"kind": "big", "t": "AVEC LE PSG", "color": "white", "size": 115, "anim": "zoom"},
+    {"kind": "text", "t": "dont la Ligue des champions 2025", "size": 52, "color": "light"}]},
+  {"type": "custom", "dur": 3.0, "source": "Goal.com, 26/12/2026, consulté le 29/12/2026",
+   "elements": [
+    {"kind": "pill", "t": "ACCUSATION 2 – 1 DÉFENSE", "color": "red"},
+    {"kind": "spacer", "h": 25},
+    {"kind": "big", "t": "« IL A VRAIMENT", "color": "white", "size": 120, "anim": "zoom"},
+    {"kind": "big", "t": "PRIS UN COUP »", "color": "red", "size": 120, "anim": "zoom"},
+    {"kind": "text", "t": "Mario Melchiot, consultant Viaplay", "size": 52, "color": "light"}]},
+  {"type": "custom", "dur": 2.5, "source": "beIN Sports, 16/12/2025, consulté le 29/12/2026",
+   "elements": [
+    {"kind": "pill", "t": "ACCUSATION 2 – 2 DÉFENSE", "color": "green"},
+    {"kind": "spacer", "h": 25},
+    {"kind": "big", "t": "MEILLEUR", "color": "green", "size": 140, "anim": "zoom"},
+    {"kind": "big", "t": "GARDIEN 2025", "color": "white", "size": 120, "anim": "zoom"},
+    {"kind": "text", "t": "élu aux trophées FIFA The Best", "size": 52, "color": "light"}]},
+  {"type": "custom", "dur": 3.0, "source": "Al Jazeera, 27/12/2026, consulté le 29/12/2026",
+   "elements": [
+    {"kind": "pill", "t": "ACCUSATION 3 – 2 DÉFENSE", "color": "red"},
+    {"kind": "spacer", "h": 25},
+    {"kind": "big", "t": "6 ERREURS", "color": "white", "size": 150, "anim": "zoom"},
+    {"kind": "big", "t": "= 6 BUTS", "color": "red", "size": 150, "anim": "zoom"},
+    {"kind": "text", "t": "cette saison, toutes compétitions", "size": 52, "color": "light"}]},
+  {"type": "custom", "dur": 2.5, "source": "Goal.com (22/09/2025), UEFA.com (11/07/2021), consultés le 29/12/2026",
+   "elements": [
+    {"kind": "pill", "t": "ACCUSATION 3 – 3 DÉFENSE", "color": "green"},
+    {"kind": "spacer", "h": 25},
+    {"kind": "big", "t": "2 TROPHÉES", "color": "green", "size": 140, "anim": "zoom"},
+    {"kind": "big", "t": "YACHINE", "color": "white", "size": 140, "anim": "zoom"},
+    {"kind": "text", "t": "en 2021 et 2025", "size": 52, "color": "light"}]},
+  {"type": "poll", "dur": 3.5, "size": 115,
+   "lines": [{"t": "3 – 3 !", "color": "gold"}, {"t": "COUPABLE", "color": "white"}, {"t": "OU ACQUITTÉ ?", "color": "white"}],
+   "options": [{"label": "COUPABLE", "color": "red"}, {"label": "ACQUITTÉ", "color": "green"}],
+   "cta": "Envoie-la à un fan de City"}
+ ]
+}

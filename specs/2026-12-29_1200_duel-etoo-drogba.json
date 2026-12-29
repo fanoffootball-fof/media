@@ -1,0 +1,29 @@
+{
+ "accent": {"split": ["green", "orange"]},
+ "left_name": "Eto'o",
+ "right_name": "Drogba",
+ "seed": 2912,
+ "music": "electro",
+ "scenes": [
+  {"type": "title", "dur": 2.0, "size": 190,
+   "lines": [{"t": "ETO'O", "color": "green"}, {"t": "VS", "color": "white"}, {"t": "DROGBA", "color": "orange"}],
+   "sub": ["Le roi de l'Afrique ?"]},
+  {"type": "duel", "dur": 5.0,
+   "rows": [{"label": "LIGUES DES CHAMPIONS", "l": 3, "r": 1},
+            {"label": "BALLONS D'OR AFRICAINS", "l": 4, "r": 2},
+            {"label": "BUTS EN SÉLECTION", "l": 56, "r": 65}],
+   "source": "UEFA.com (25/05/2010), FIFA (10/03/2021), Goal, consultés le 29/12/2026"},
+  {"type": "statement", "dur": 3.5, "size": 105,
+   "lines": [{"t": "ETO'O :", "color": "green"}, {"t": "2 TRIPLÉS", "color": "white"}, {"t": "DE SUITE", "color": "gold"}],
+   "box": ["Barça en 2009, puis l'Inter en 2010", "Buteur en finale de LdC 2006 et 2009"],
+   "source": "UEFA.com (25/05/2010), FC Barcelone (19/03/2018), consultés le 29/12/2026"},
+  {"type": "statement", "dur": 3.5, "size": 105,
+   "lines": [{"t": "DROGBA :", "color": "orange"}, {"t": "44 BUTS", "color": "white"}, {"t": "EN LIGUE DES CHAMPIONS", "color": "gold"}],
+   "box": ["Vainqueur avec Chelsea en 2012", "et 4 titres de Premier League"],
+   "source": "Goal, consulté le 29/12/2026"},
+  {"type": "poll", "dur": 4.0, "size": 115,
+   "lines": [{"t": "LE PLUS GRAND", "color": "white"}, {"t": "AFRICAIN ?", "color": "gold"}],
+   "options": [{"label": "ETO'O", "color": "green"}, {"label": "DROGBA", "color": "orange"}],
+   "cta": "Ton roi en commentaire"}
+ ]
+}
