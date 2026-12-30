@@ -1,0 +1,27 @@
+{
+  "accent": "purple",
+  "seed": 3012,
+  "music": "samba",
+  "scenes": [
+    {"type": "title", "dur": 1.8, "kicker": "BILAN 2026", "size": 190,
+     "lines": [{"t": "MBAPPÉ", "color": "white"}, {"t": "KANE", "color": "gold"}, {"t": "L'ESPAGNE", "color": "white"}],
+     "sub": ["3 moments, un seul gagnant"]},
+    {"type": "statement", "dur": 4.0, "size": 100,
+     "lines": [{"t": "MOMENT N°1", "color": "gold"}, {"t": "L'ESPAGNE", "color": "white"}, {"t": "2e ÉTOILE", "color": "red"}],
+     "box": ["Finale : 1-0 contre l'Argentine", "Ferran Torres à la 106e minute"],
+     "source": "Al Jazeera, 19/07/2026 (New Jersey, après prolongation)"},
+    {"type": "counters", "dur": 4.0, "top": "MOMENT N°2 · MBAPPÉ",
+     "items": [{"value": 22, "from": 0, "label": "BUTS EN COUPE DU MONDE", "color": "gold"}],
+     "chips": [{"label": "Mbappé", "sub": "22 buts", "color": "blue"}, {"label": "Messi", "sub": "21 buts", "color": "cyan"}],
+     "badge": "RECORD DE L'HISTOIRE",
+     "source": "Euronews et beIN Sports, 20/07/2026 · 10 buts au Mondial 2026"},
+    {"type": "counters", "dur": 4.0, "top": "MOMENT N°3 · KANE BALLON D'OR",
+     "items": [{"value": 28, "from": 0, "label": "POINTS D'AVANCE", "color": "gold"}],
+     "chips": [{"label": "Kane", "sub": "1 055 pts", "color": "red"}, {"label": "Mbappé", "sub": "1 027 pts", "color": "blue"}],
+     "source": "Paris Match Belgique (Belga), 31/10/2026"},
+    {"type": "poll", "dur": 4.0, "size": 125,
+     "lines": [{"t": "LE MOMENT", "color": "white"}, {"t": "DE 2026 ?", "color": "gold"}],
+     "options": [{"label": "L'ESPAGNE", "color": "red"}, {"label": "MBAPPÉ", "color": "blue"}, {"label": "KANE", "color": "gold"}],
+     "cta": "Ton n°1 de l'année en commentaire"}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "accent": "red",
+  "seed": 7130,
+  "music": "epique",
+  "scenes": [
+    {"type": "title", "dur": 2.0, "kicker": "LE 11 À COMPLÉTER N°7", "lines": [{"t": "LE 11 DE", "color": "white"}, {"t": "LIVERPOOL", "color": "gold"}],
+     "size": 190, "sub": ["Il manque un attaquant"]},
+    {"type": "pitch", "dur": 6.0, "kicker": "LE 11 À COMPLÉTER", "title": "QUI TU METS ?", "view_from": 0, "att_color": "#C8102E",
+     "players": [
+       {"team": "gk", "label": "Clemence", "path": [[50, 12, 0]]},
+       {"team": "att", "label": "Hansen", "path": [[28, 26, 0]]},
+       {"team": "att", "label": "Van Dijk", "path": [[72, 26, 0]]},
+       {"team": "att", "label": "Robertson", "path": [[9, 42, 0]]},
+       {"team": "att", "label": "Neal", "path": [[91, 42, 0]]},
+       {"team": "att", "label": "Barnes", "path": [[14, 68, 0]]},
+       {"team": "att", "label": "Souness", "path": [[32, 54, 0]]},
+       {"team": "att", "label": "Gerrard", "path": [[68, 54, 0]]},
+       {"team": "att", "label": "Salah", "path": [[86, 68, 0]]},
+       {"team": "att", "label": "Dalglish", "path": [[34, 80, 0]]},
+       {"team": "att", "label": "?", "star": true, "path": [[66, 84, 0]]}
+     ],
+     "captions": [[0, "Il manque : l'attaquant à côté de Dalglish"]],
+     "source": "Onze choisi par Fan of Football · joueurs passés par le club, d'après liverpoolfc.com"},
+    {"type": "cards", "dur": 4.0, "title": "LES 3 CANDIDATS",
+     "items": [["RUSH · 346 BUTS", "Meilleur buteur de l'histoire du club"],
+               ["FOWLER · 183 BUTS", "12e du vote Liverpool's Greatest 2026"],
+               ["SUÁREZ · 82 BUTS", "15e du vote Liverpool's Greatest 2026"]],
+     "source": "liverpoolfc.com (meilleurs buteurs et vote 2026), consulté le 30/12/2026"},
+    {"type": "poll", "dur": 4.0, "lines": [{"t": "TON BUTEUR", "color": "white"}, {"t": "POUR LIVERPOOL ?", "color": "gold"}],
+     "size": 120,
+     "options": [{"label": "RUSH", "color": "red"}, {"label": "FOWLER", "color": "gold"}, {"label": "SUÁREZ", "color": "cyan"}],
+     "cta": "Envoie-la à un fan de Liverpool"}
+  ]
+}
