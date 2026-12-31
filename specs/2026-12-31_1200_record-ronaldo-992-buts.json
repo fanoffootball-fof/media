@@ -1,0 +1,113 @@
+{
+ "accent": "orange",
+ "seed": 3112,
+ "music": "electro",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "OBJECTIF 1000 BUTS",
+   "size": 200,
+   "lines": [
+    {
+     "t": "RONALDO",
+     "color": "white"
+    },
+    {
+     "t": "PLUS QUE 8",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Il finit 2026 à 992 buts"
+   ]
+  },
+  {
+   "type": "progress",
+   "dur": 4.5,
+   "top": "BUTS EN CARRIÈRE",
+   "value": 992,
+   "from": 900,
+   "label": "BUTS",
+   "target": 1000,
+   "big": "ENCORE 8",
+   "sub": "Clubs et sélection",
+   "source": "WION et Deccan Herald (24/12/2026), consultés le 31/12/2026"
+  },
+  {
+   "type": "cards",
+   "dur": 5.0,
+   "title": "OÙ IL LES A MARQUÉS",
+   "subtitle": "Plus Juventus 101 et Sporting 5",
+   "items": [
+    [
+     "REAL MADRID",
+     "450 buts en 438 matchs"
+    ],
+    [
+     "PORTUGAL",
+     "146 buts en 234 matchs"
+    ],
+    [
+     "MAN UNITED ET AL NASSR",
+     "145 buts chacun"
+    ]
+   ],
+   "source": "WION (24/12/2026), consulté le 31/12/2026"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "size": 96,
+   "lines": [
+    {
+     "t": "LE 992e",
+     "color": "gold"
+    },
+    {
+     "t": "SUR PENALTY",
+     "color": "white"
+    },
+    {
+     "t": "EN FINALE",
+     "color": "orange"
+    }
+   ],
+   "box": [
+    "Al Nassr 3-1 Al Ahli, Supercoupe saoudite (23/12)",
+    "Son 38e trophée en carrière"
+   ],
+   "source": "Deccan Herald et myKhel (23-24/12/2026), consultés le 31/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 4.0,
+   "size": 115,
+   "lines": [
+    {
+     "t": "LE 1000e BUT",
+     "color": "white"
+    },
+    {
+     "t": "IL TOMBE QUAND ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "AVANT MARS",
+     "color": "green"
+    },
+    {
+     "label": "AVANT L'ÉTÉ",
+     "color": "orange"
+    },
+    {
+     "label": "JAMAIS",
+     "color": "red"
+    }
+   ],
+   "cta": "Ton pronostic en commentaire"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "accent": "red",
+ "seed": 3118,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "QUIZ FOOT",
+   "size": 200,
+   "lines": [
+    {
+     "t": "DEVINE",
+     "color": "white"
+    },
+    {
+     "t": "LE JOUEUR",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Un ailier gaucher redoutable",
+    "Tu trouves en combien d'indices ?"
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 0,
+   "clues": [
+    [
+     "Né en 1984 aux Pays-Bas",
+     "Formé à Groningue"
+    ],
+    [
+     "PSV, Chelsea, Real Madrid",
+     "2 titres de Premier League"
+    ],
+    [
+     "But de la victoire en finale",
+     "de LdC 2013, à la 89e minute"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 1,
+   "clues": [
+    [
+     "Né en 1984 aux Pays-Bas",
+     "Formé à Groningue"
+    ],
+    [
+     "PSV, Chelsea, Real Madrid",
+     "2 titres de Premier League"
+    ],
+    [
+     "But de la victoire en finale",
+     "de LdC 2013, à la 89e minute"
+    ]
+   ]
+  },
+  {
+   "type": "quiz_clue",
+   "dur": 4.0,
+   "index": 2,
+   "clues": [
+    [
+     "Né en 1984 aux Pays-Bas",
+     "Formé à Groningue"
+    ],
+    [
+     "PSV, Chelsea, Real Madrid",
+     "2 titres de Premier League"
+    ],
+    [
+     "But de la victoire en finale",
+     "de LdC 2013, à la 89e minute"
+    ]
+   ]
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "pre": "C'EST…",
+   "lines": [
+    "ARJEN",
+    "ROBBEN"
+   ],
+   "sub": "Bayern 2009-2019 : 8 titres de Bundesliga",
+   "pill": "96 sélections, 37 buts",
+   "source": "Wikipédia (EN) et UEFA.com (04/07/2019), consultés le 31/12/2026"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "size": 105,
+   "lines": [
+    {
+     "t": "LE MEILLEUR AILIER",
+     "color": "white"
+    },
+    {
+     "t": "DES ANNÉES 2010 ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "ROBBEN",
+     "color": "red"
+    },
+    {
+     "label": "RIBÉRY",
+     "color": "blue"
+    },
+    {
+     "label": "HAZARD",
+     "color": "cyan"
+    }
+   ],
+   "cta": "Envoie-la à un fan du Bayern"
+  }
+ ]
+}
