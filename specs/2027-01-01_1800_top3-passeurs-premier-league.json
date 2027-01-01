@@ -1,0 +1,71 @@
+{
+ "accent": "cyan",
+ "seed": 2702,
+ "music": "epique",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "kicker": "TOP 3",
+   "lines": [
+    {"t": "GIGGS", "color": "gold"},
+    {"t": "DE BRUYNE", "color": "white"},
+    {"t": "FÀBREGAS", "color": "white"}
+   ],
+   "size": 160,
+   "sub": ["Les rois de la passe D en PL"]
+  },
+  {
+   "type": "cards",
+   "dur": 5.5,
+   "title": "MEILLEURS PASSEURS",
+   "subtitle": "de l'histoire de la Premier League",
+   "numbered": true,
+   "items": [
+    ["RYAN GIGGS", "162 passes D · 632 matchs"],
+    ["KEVIN DE BRUYNE", "119 passes D"],
+    ["CESC FÀBREGAS", "111 passes D · 350 matchs"]
+   ],
+   "source": "NBC Sports (06/12/2026) et premierleague.com (matchs), consultés le 01/01/2027"
+  },
+  {
+   "type": "counters",
+   "dur": 3.5,
+   "top": "GIGGS, LE RECORD",
+   "items": [
+    {"value": 162, "from": 0, "label": "PASSES DÉCISIVES", "size": 260, "color": "gold"}
+   ],
+   "chips": [
+    {"label": "43 de plus", "sub": "que De Bruyne", "color": "cyan"},
+    {"label": "632 matchs", "sub": "de Premier League", "color": "white"}
+   ],
+   "source": "NBC Sports (06/12/2026) et premierleague.com, consultés le 01/01/2027"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "JUSTE DERRIÈRE :", "color": "white"},
+    {"t": "ROONEY 103", "color": "gold"},
+    {"t": "LAMPARD 102", "color": "white"}
+   ],
+   "box": ["4e et 5e de l'histoire"],
+   "source": "NBC Sports (06/12/2026) et premierleague.com, consultés le 01/01/2027"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE MEILLEUR", "color": "white"},
+    {"t": "PASSEUR DE L'HISTOIRE ?", "color": "gold"}
+   ],
+   "size": 100,
+   "options": [
+    {"label": "GIGGS", "color": "red"},
+    {"label": "DE BRUYNE", "color": "cyan"},
+    {"label": "FÀBREGAS", "color": "blue"}
+   ],
+   "cta": "Envoie-la à ton pote fan de Premier League"
+  }
+ ]
+}

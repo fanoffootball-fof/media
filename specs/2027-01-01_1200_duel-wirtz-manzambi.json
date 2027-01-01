@@ -1,0 +1,65 @@
+{
+ "accent": {"split": ["red", "purple"]},
+ "left_name": "Wirtz",
+ "right_name": "Manzambi",
+ "seed": 2701,
+ "music": "samba",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 1.8,
+   "lines": [
+    {"t": "WIRTZ", "color": "red"},
+    {"t": "VS", "color": "gold"},
+    {"t": "MANZAMBI", "color": "purple"}
+   ],
+   "size": 190,
+   "sub": ["Le roi des passes D en PL ?"]
+  },
+  {
+   "type": "duel",
+   "dur": 4.5,
+   "rows": [
+    {"label": "MATCHS", "l": 18, "r": 15},
+    {"label": "PASSES D", "l": 8, "r": 8}
+   ],
+   "source": "Premier League 2026-27 · ESPN (stats au 31/12/2026), consulté le 01/01/2027"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "MANZAMBI :", "color": "purple"},
+    {"t": "8 PASSES D", "color": "gold"},
+    {"t": "EN 15 MATCHS", "color": "white"}
+   ],
+   "box": ["1re saison en Premier League", "arrivé de Fribourg cet été"],
+   "source": "ESPN (au 31/12/2026), Sky Sports (26/12) et Nau.ch (22/12), consultés le 01/01/2027"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {"t": "WIRTZ :", "color": "red"},
+    {"t": "8 PASSES D", "color": "gold"},
+    {"t": "+ 4 BUTS", "color": "white"}
+   ],
+   "box": ["À égalité en tête des passeurs", "de la Premier League"],
+   "source": "ESPN (stats au 31/12/2026), consulté le 01/01/2027"
+  },
+  {
+   "type": "poll",
+   "dur": 3.5,
+   "lines": [
+    {"t": "LE MEILLEUR", "color": "white"},
+    {"t": "PASSEUR DE PL ?", "color": "gold"}
+   ],
+   "size": 110,
+   "options": [
+    {"label": "WIRTZ", "color": "red"},
+    {"label": "MANZAMBI", "color": "purple"}
+   ],
+   "cta": "Wirtz ou Manzambi ? Ton choix en commentaire"
+  }
+ ]
+}
