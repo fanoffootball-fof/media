@@ -1,0 +1,28 @@
+{
+ "accent": "red",
+ "seed": 2702,
+ "music": "electro",
+ "scenes": [
+  {"type": "title", "dur": 2.0, "kicker": "AVANT LE WEEK-END", "size": 190,
+   "lines": [{"t": "BRUNO", "color": "white"}, {"t": "FERNANDES", "color": "gold"}],
+   "sub": ["Le patron de Man United", "Premier League 2026-27"], "pill": "MAN UNITED"},
+  {"type": "counters", "dur": 4.0, "top": "PREMIER LEAGUE 2026-27",
+   "items": [{"value": 8, "from": 0, "label": "BUTS", "size": 260, "color": "gold"},
+             {"value": 5, "from": 0, "label": "PASSES D.", "size": 260, "color": "white"}],
+   "badge": "13 buts où il est décisif",
+   "source": "VAVEL, SoccerNews (01/01/2027) et Squawka, consultés le 02/01/2027"},
+  {"type": "statement", "dur": 3.5, "size": 120,
+   "lines": [{"t": "58", "color": "gold"}, {"t": "OCCASIONS CRÉÉES", "color": "white"}],
+   "box": ["Pour ses coéquipiers", "en championnat cette saison"],
+   "source": "Squawka, consulté le 02/01/2027"},
+  {"type": "statement", "dur": 3.5, "size": 105,
+   "lines": [{"t": "UNITED 15E", "color": "white"}, {"t": "2 VICTOIRES DE SUITE", "color": "gold"}],
+   "box": ["2-0 contre Forest, 2-0 contre Sunderland", "Brighton est 3e, 17 points devant"],
+   "source": "Squawka, classement après 18 matchs, consulté le 02/01/2027"},
+  {"type": "poll", "dur": 4.0, "size": 115,
+   "lines": [{"t": "IL MARQUE", "color": "white"}, {"t": "À BRIGHTON ?", "color": "gold"}],
+   "options": [{"label": "OUI", "color": "green"}, {"label": "NON", "color": "red"}],
+   "cta": "Réponds avant 13h30 en commentaire",
+   "source": "Brighton – Man United, samedi 02/01 à 13h30"}
+ ]
+}

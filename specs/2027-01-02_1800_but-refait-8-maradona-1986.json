@@ -1,0 +1,452 @@
+{
+ "accent": "cyan",
+ "seed": 1986,
+ "music": "stade",
+ "scenes": [
+  {
+   "type": "title",
+   "dur": 2.0,
+   "kicker": "BUT REFAIT N°8",
+   "size": 190,
+   "lines": [
+    {
+     "t": "DIEGO",
+     "color": "white"
+    },
+    {
+     "t": "MARADONA",
+     "color": "gold"
+    }
+   ],
+   "sub": [
+    "Le but du siècle",
+    "Argentine 2-1 Angleterre · 1986"
+   ]
+  },
+  {
+   "type": "pitch",
+   "dur": 7.0,
+   "kicker": "BUT REFAIT N°8",
+   "title": "MARADONA · 1986",
+   "view_from": 40,
+   "speed": 2.0,
+   "players": [
+    {
+     "team": "def",
+     "path": [
+      [
+       57,
+       49,
+       0
+      ],
+      [
+       58,
+       50,
+       1.2
+      ],
+      [
+       61,
+       48,
+       2.5
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "label": "Reid",
+     "path": [
+      [
+       63,
+       52,
+       0
+      ],
+      [
+       65,
+       54,
+       3.0
+      ],
+      [
+       66,
+       56,
+       5.0
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "label": "Butcher",
+     "path": [
+      [
+       60,
+       70,
+       0
+      ],
+      [
+       63,
+       71,
+       5.5
+      ],
+      [
+       62,
+       74,
+       6.7
+      ],
+      [
+       60,
+       79,
+       8.5
+      ],
+      [
+       57,
+       79,
+       10.5
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "label": "Fenwick",
+     "path": [
+      [
+       52,
+       80,
+       0
+      ],
+      [
+       56,
+       82,
+       7.0
+      ],
+      [
+       57,
+       85,
+       7.9
+      ],
+      [
+       62,
+       88,
+       9.0
+      ],
+      [
+       70,
+       84,
+       11.0
+      ]
+     ]
+    },
+    {
+     "team": "def",
+     "path": [
+      [
+       38,
+       84,
+       0
+      ],
+      [
+       41,
+       88,
+       9.0
+      ],
+      [
+       42,
+       90,
+       11.0
+      ]
+     ]
+    },
+    {
+     "team": "gk",
+     "label": "Shilton",
+     "path": [
+      [
+       50,
+       98.5,
+       0
+      ],
+      [
+       51,
+       96,
+       8.5
+      ],
+      [
+       52,
+       92.5,
+       9.6
+      ],
+      [
+       56,
+       91,
+       10.4
+      ],
+      [
+       57,
+       90.5,
+       11.0
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "label": "Enrique",
+     "path": [
+      [
+       52,
+       42,
+       0
+      ],
+      [
+       50,
+       46,
+       2.0
+      ],
+      [
+       47,
+       52,
+       5.0
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "path": [
+      [
+       36,
+       60,
+       0
+      ],
+      [
+       34,
+       72,
+       5.0
+      ],
+      [
+       32,
+       82,
+       9.0
+      ]
+     ]
+    },
+    {
+     "team": "att",
+     "label": "Maradona",
+     "star": true,
+     "path": [
+      [
+       57,
+       45.5,
+       0
+      ],
+      [
+       58,
+       46,
+       0.5
+      ],
+      [
+       60,
+       49,
+       1.5
+      ],
+      [
+       64,
+       53,
+       2.5
+      ],
+      [
+       68,
+       58,
+       3.5
+      ],
+      [
+       70,
+       64,
+       4.5
+      ],
+      [
+       70,
+       69,
+       5.5
+      ],
+      [
+       66,
+       75,
+       6.7
+      ],
+      [
+       61,
+       81,
+       7.8
+      ],
+      [
+       56,
+       85,
+       8.8
+      ],
+      [
+       51,
+       89,
+       9.7
+      ],
+      [
+       46,
+       95,
+       10.4
+      ],
+      [
+       46.5,
+       97.5,
+       11.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     52.5,
+     42.5,
+     0
+    ],
+    [
+     58,
+     46.6,
+     0.5
+    ],
+    [
+     60,
+     49.6,
+     1.5
+    ],
+    [
+     64,
+     53.6,
+     2.5
+    ],
+    [
+     68,
+     58.6,
+     3.5
+    ],
+    [
+     70,
+     64.6,
+     4.5
+    ],
+    [
+     70,
+     69.6,
+     5.5
+    ],
+    [
+     66,
+     75.6,
+     6.7
+    ],
+    [
+     61,
+     81.6,
+     7.8
+    ],
+    [
+     56,
+     85.6,
+     8.8
+    ],
+    [
+     51,
+     89.6,
+     9.7
+    ],
+    [
+     46,
+     95.6,
+     10.4
+    ],
+    [
+     49,
+     101.2,
+     11.0
+    ]
+   ],
+   "goal_t": 11.0,
+   "captions": [
+    [
+     0,
+     "Enrique le sert dans sa moitié"
+    ],
+    [
+     1.2,
+     "Il file côté droit"
+    ],
+    [
+     3.4,
+     "Reid est débordé"
+    ],
+    [
+     6.2,
+     "Butcher, puis Fenwick…"
+    ],
+    [
+     9.6,
+     "Il efface Shilton !"
+    ]
+   ],
+   "source": "Reconstitution schématique (accélérée ×2) · d'après Goal et ESPN"
+  },
+  {
+   "type": "pitch",
+   "dur": 6.5,
+   "kicker": "VITESSE RÉELLE",
+   "title": "MARADONA · 1986",
+   "keep_header": true,
+   "view_from": 40,
+   "speed": 1.0,
+   "t0": 6.0,
+   "replay": true,
+   "source": "Reconstitution schématique · d'après Goal et ESPN"
+  },
+  {
+   "type": "statement",
+   "dur": 3.5,
+   "lines": [
+    {
+     "t": "22 JUIN 1986",
+     "color": "white"
+    },
+    {
+     "t": "11 SECONDES",
+     "color": "gold"
+    }
+   ],
+   "box": [
+    "Quart de finale du Mondial, à Mexico",
+    "Élu « but du siècle » en 2002"
+   ],
+   "source": "Goal (22/06/2022) et ESPN (30/05/2014), consultés le 02/01/2027"
+  },
+  {
+   "type": "poll",
+   "dur": 4.0,
+   "size": 115,
+   "lines": [
+    {
+     "t": "TOUJOURS LE PLUS",
+     "color": "white"
+    },
+    {
+     "t": "BEAU BUT DU MONDE ?",
+     "color": "gold"
+    }
+   ],
+   "options": [
+    {
+     "label": "OUI",
+     "color": "green"
+    },
+    {
+     "label": "NON",
+     "color": "red"
+    }
+   ],
+   "cta": "Envoie-la à un fan de l'Argentine"
+  }
+ ]
+}
